@@ -123,8 +123,23 @@ code { font-family: var(--mono); font-size: .86em; }
 .stage button[aria-checked="true"] .nm, .stage button:hover .nm { color: var(--champagne); }
 .stage button:focus-visible { outline: none; }
 .stage button:focus-visible .nm { outline: 1px solid var(--champagne); outline-offset: 4px; }
-.bubble { position: absolute; z-index: 3; left: 50%; bottom: calc(100% + 4px); width: max-content; max-width: min(250px, 42vw); padding: 12px 16px; border-radius: 2px; background: var(--alabaster); color: var(--ink); font: italic 15px/1.4 var(--serif); text-align: left; box-shadow: 0 24px 50px -24px rgba(0,0,0,.9); border-top: 2px solid var(--gold); opacity: 0; transform: translate(-50%, 10px); transition: opacity .35s, transform .45s var(--ease); pointer-events: none; }
-.bubble::after { content: ""; position: absolute; left: 50%; top: 100%; transform: translateX(-50%); border: 7px solid transparent; border-top-color: var(--alabaster); }
+/* speech bubble: liquid glass. Frosted, lit from the top left, a fine light rim, a matching glass tail. */
+.bubble { position: absolute; z-index: 3; left: 50%; bottom: calc(100% + 12px); width: max-content; max-width: min(260px, 42vw); padding: 14px 18px 15px; border-radius: 20px; isolation: isolate;
+  background:
+    radial-gradient(120% 90% at 0% 0%, rgba(255,255,255,.2), transparent 55%),
+    linear-gradient(160deg, rgba(255,255,255,.12), rgba(255,255,255,.04) 55%, rgba(197,160,89,.09));
+  -webkit-backdrop-filter: blur(18px) saturate(1.7); backdrop-filter: blur(18px) saturate(1.7);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.32), inset 0 -10px 24px -16px rgba(231,213,169,.35), 0 26px 50px -22px rgba(0,0,0,.85), 0 0 0 .5px rgba(0,0,0,.25);
+  color: #F5F0E4; font: italic 15px/1.45 var(--serif); text-align: left; text-shadow: 0 1px 1px rgba(0,0,0,.25);
+  opacity: 0; transform: translate(-50%, 10px); transition: opacity .35s, transform .45s var(--ease); pointer-events: none; }
+.bubble::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; padding: 1px; pointer-events: none;
+  background: linear-gradient(135deg, rgba(255,255,255,.6), rgba(231,213,169,.28) 35%, rgba(255,255,255,.06) 65%, rgba(197,160,89,.45));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; }
+.bubble::after { content: ""; position: absolute; left: 50%; bottom: -8px; width: 16px; height: 16px; transform: translateX(-50%) rotate(45deg); border-bottom-right-radius: 4px;
+  background: linear-gradient(135deg, transparent 50%, rgba(255,255,255,.07) 50%), rgba(24,48,38,.35);
+  -webkit-backdrop-filter: blur(18px) saturate(1.7); backdrop-filter: blur(18px) saturate(1.7);
+  border-right: 1px solid rgba(197,160,89,.4); border-bottom: 1px solid rgba(197,160,89,.4);
+  clip-path: polygon(100% 0, 100% 100%, 0 100%); }
 .stage button[aria-checked="true"] .bubble { opacity: 1; transform: translate(-50%, 0); }
 .stage button:first-child .bubble { left: 0; transform: translate(0, 10px); } .stage button:first-child .bubble::after { left: 26%; }
 .stage button:first-child[aria-checked="true"] .bubble { transform: none; }
@@ -143,7 +158,7 @@ code { font-family: var(--mono); font-size: .86em; }
 }
 @media (max-width: 560px) {
   .hero h1 { font-size: 34px; }
-  .stage { --h: 148px; padding-top: 96px; }
+  .stage { --h: 148px; padding-top: 150px; }
   .stage .nm { font-size: 9.5px; letter-spacing: .18em; }
   .btn { min-height: 46px; padding: 0 22px; }
 }
