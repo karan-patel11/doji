@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>DOJI by KAPS · launching soon</title>
-<meta name="description" content="DOJI is a local, open-source equity research tool: every number cited, every number checked in code. Watch the crew work a run, then try to get a number past Jev. Launching soon. Research only, not financial advice.">
+<meta name="description" content="DOJI is a local, open-source equity research tool: every number cited, every number checked in code. Meet the crew. Launching soon. Research only, not financial advice.">
 <meta name="theme-color" content="#0B1D16">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/favicon.ico" sizes="any">
@@ -22,166 +22,105 @@
 <body>
 <header class="nav">
   <div class="wrap">
-    <a class="brand" href="#top"><img src="assets/doji-mark.svg" alt="" width="34" height="34">DOJI</a>
-    <nav class="pills" aria-label="Sections">
+    <a class="brand" href="#top" aria-label="DOJI, back to top"><img src="assets/doji-mark.svg" alt="" width="30" height="30"><span>DOJI</span></a>
+    <nav class="links" aria-label="Sections">
       <a href="#crew">The crew</a>
-      <a href="#theatre">Watch a run</a>
+      <a href="#principles">Principles</a>
       <a href="#jev">Beat Jev</a>
-      <a href="#confidence">Confidence</a>
-      <a href="#install">Install</a>
-      <a href="#status">Status</a>
       <a href="#faq">Questions</a>
     </nav>
-    <a class="btn ghost" href="https://github.com/karan-patel11/doji">GitHub</a>
+    <a class="btn line small" href="https://github.com/karan-patel11/doji">Follow on GitHub</a>
   </div>
 </header>
 
 <main id="top">
-<!-- ============ hero + crew ============ -->
+<!-- ============ hero ============ -->
 <section class="hero" id="hero">
   <div class="wrap">
     <div class="hero-copy">
-    <img class="lockup" src="assets/doji-lockup.svg" alt="DOJI by KAPS" width="1060" height="424">
-    <span class="soon"><i aria-hidden="true"></i>Launching soon</span>
-    <h1>Every number cited. <span class="dim">Every number checked in code.</span></h1>
-    <p class="lede">DOJI is a local, open-source equity research tool. You give it a US ticker; code fetches the facts from public sources and writes each one to an evidence ledger with an ID such as <span class="id">E12</span>. AI analysts argue the case using only those facts, and a code verifier checks every number they cite before anything reaches you.</p>
-    <div class="chips" aria-label="Build status">
-      <span class="chip ok">B0–B4 done</span>
-      <span class="chip ok">B5 offline gate passed</span>
-      <span class="chip wait">No run against a real model yet</span>
-    </div>
-    <div class="cta">
-      <a class="btn primary" href="#theatre">▶ Watch the crew work a run</a>
-      <a class="btn ghost" href="#jev">Try to get a number past Jev</a>
-    </div>
-    <p class="disc">Research only, not financial advice.</p>
+      <img class="lockup" src="assets/doji-lockup.svg" alt="DOJI by KAPS" width="1060" height="424">
+      <p class="eyebrow soon"><i aria-hidden="true"></i>Launching soon</p>
+      <h1>Every number cited.<br><em>Every number checked in code.</em></h1>
+      <p class="lede">DOJI is a local, open-source equity research desk. Code gathers the facts from public sources and gives each one an evidence ID. A crew of AI analysts argues the case using only those facts, and a verifier checks every number they cite before anything reaches you.</p>
+      <div class="cta">
+        <a class="btn gold" href="https://github.com/karan-patel11/doji">Follow on GitHub</a>
+        <a class="btn line" href="#crew">Meet the crew</a>
+      </div>
+      <p class="fine">Research only, not financial advice.</p>
     </div>
 
-    <div class="crew" id="crew">
-      <fieldset>
-        <legend>Meet the crew</legend>
-        <p class="hint">Pick a character. Arrow keys work too.</p>
-        <div class="lineup" id="lineup">
-          <label style="--d:0s"><input type="radio" name="agent" value="jev" aria-label="Jev, Verifier"><span class="fig"><span class="bubble">I'm not a model. I check every number and stamp PASS or FAIL.</span><img src="assets/jev.webp" width="330" height="778" alt="Jev, a gold robot with a blank black visor, holding a stamp and a clipboard."></span><span class="name">Jev</span></label>
-          <label style="--d:-1s"><input type="radio" name="agent" value="iris" aria-label="Iris, Technicals"><span class="fig"><span class="bubble">Price, volume and tested technical signals. That's my lane.</span><img src="assets/iris.webp" width="315" height="778" alt="Iris in cobalt blue, studying a candlestick chart on a tablet."></span><span class="name">Iris</span></label>
-          <label style="--d:-2s"><input type="radio" name="agent" value="yoko" aria-label="Yoko, Chief" checked><span class="fig"><span class="bubble">I run the debate and write the verdict. Code sets the confidence, not me.</span><img src="assets/yoko.webp" width="431" height="778" alt="Yoko in a dark coat and gold-trimmed hat, directing the team."></span><span class="name">Yoko</span></label>
-          <label style="--d:-3s"><input type="radio" name="agent" value="theo" aria-label="Theo, Fundamentals"><span class="fig"><span class="bubble">SEC filings and financials. Every figure I give carries its evidence ID.</span><img src="assets/theo.webp" width="330" height="778" alt="Theo in sage green, writing in a ledger through round glasses."></span><span class="name">Theo</span></label>
-          <label style="--d:-4s"><input type="radio" name="agent" value="remy" aria-label="Remy, News and events"><span class="fig"><span class="bubble">Headlines and company events. News can only lower confidence, never raise it.</span><img src="assets/remy.webp" width="422" height="778" alt="Remy in burnt orange, sharing a discovery."></span><span class="name">Remy</span></label>
-        </div>
-        <div class="profile" aria-live="polite">
-          <article id="p-jev"><h3>Jev <small>Verifier · code only, not a model</small></h3><p>Checks every number an analyst cites against its evidence entry, on value, fact and period, scans for advice wording, and stamps PASS or FAIL.</p></article>
-          <article id="p-iris"><h3>Iris <small>Technicals</small></h3><p>Price, volume and tested technical signals from daily prices. When Remy cites news, code looks for an abnormal price move on that date in Iris's lane.</p></article>
-          <article id="p-yoko"><h3>Yoko <small>Chief</small></h3><p>Runs the debate, asks 0–3 follow-up questions and writes the verdict: Bullish, Bearish or Neutral for each horizon, with proof IDs. Code, not Yoko, sets the confidence.</p></article>
-          <article id="p-theo"><h3>Theo <small>Fundamentals</small></h3><p>SEC filings and financials. When Remy cites news, code looks for a filing near that date in Theo's lane.</p></article>
-          <article id="p-remy"><h3>Remy <small>News and events</small></h3><p>News headlines and company events. Headlines stay unrated until the proposed publisher tier list is approved.</p></article>
-        </div>
-        <p class="lanes">In round 1 each analyst sees only its own lane's evidence. Agents never message each other: every step goes through the controller as an event in the run's log.</p>
-      </fieldset>
+    <div class="stage" id="lineup" role="radiogroup" aria-label="The crew: pick a character">
+      <button type="button" role="radio" aria-checked="false" aria-label="Jev, verifier" data-c="jev" style="--d:0s" tabindex="-1"><span class="bubble">I'm not a model. I check every number and stamp PASS or FAIL.</span><img src="assets/jev.webp" width="330" height="778" alt="Jev"><span class="nm">Jev</span></button>
+      <button type="button" role="radio" aria-checked="false" aria-label="Iris, technicals" data-c="iris" style="--d:-1.1s" tabindex="-1"><span class="bubble">Price, volume and tested signals. That's my lane.</span><img src="assets/iris.webp" width="315" height="778" alt="Iris"><span class="nm">Iris</span></button>
+      <button type="button" role="radio" aria-checked="true" aria-label="Yoko, chief" data-c="yoko" style="--d:-2.2s"><span class="bubble">I run the debate and write the verdict. Code sets the confidence, not me.</span><img src="assets/yoko.webp" width="431" height="778" alt="Yoko"><span class="nm">Yoko</span></button>
+      <button type="button" role="radio" aria-checked="false" aria-label="Theo, fundamentals" data-c="theo" style="--d:-3.3s" tabindex="-1"><span class="bubble">Filings and financials. Every figure I give carries its evidence ID.</span><img src="assets/theo.webp" width="330" height="778" alt="Theo"><span class="nm">Theo</span></button>
+      <button type="button" role="radio" aria-checked="false" aria-label="Remy, news and events" data-c="remy" style="--d:-4.4s" tabindex="-1"><span class="bubble">Headlines and company events. News can only lower confidence.</span><img src="assets/remy.webp" width="422" height="778" alt="Remy"><span class="nm">Remy</span></button>
     </div>
-    <a class="scrollcue" href="#theatre">Watch a run<i aria-hidden="true"></i></a>
+  </div>
+  <a class="cue" href="#crew" aria-label="Scroll to the crew"><span></span></a>
+</section>
+
+<!-- ============ crew showcase ============ -->
+<section class="crew" id="crew" data-c="yoko">
+  <div class="wrap">
+    <header class="head reveal">
+      <p class="eyebrow">The crew</p>
+      <h2>Five characters. <em>One rule: show your evidence.</em></h2>
+    </header>
+    <div class="show reveal">
+      <div class="arch" aria-hidden="true">
+        <img id="show-img" src="assets/yoko.webp" width="431" height="778" alt="">
+      </div>
+      <div class="dossier" aria-live="polite">
+        <p class="count"><span id="show-n">03</span><span class="of"> / 05</span></p>
+        <p class="eyebrow" id="show-role">Chief</p>
+        <h3 id="show-name">Yoko</h3>
+        <p class="quote" id="show-quote">“I run the debate and write the verdict. Code sets the confidence, not me.”</p>
+        <p class="desc" id="show-desc">Runs the debate, asks up to three follow-up questions and writes the verdict: Bullish, Bearish or Neutral for each horizon, with proof IDs. Code, not Yoko, sets the confidence.</p>
+        <ul class="tags" id="show-tags"><li>Debate</li><li>Follow-up questions</li><li>Verdict</li></ul>
+        <div class="pager">
+          <button type="button" class="arrow" id="prev" aria-label="Previous character">←</button>
+          <div class="thumbs" role="tablist" aria-label="Choose a character" id="thumbs">
+            <button type="button" role="tab" data-c="jev" aria-selected="false" tabindex="-1"><img src="assets/jev.webp" width="330" height="778" alt="" loading="lazy"><span>Jev</span></button>
+            <button type="button" role="tab" data-c="iris" aria-selected="false" tabindex="-1"><img src="assets/iris.webp" width="315" height="778" alt="" loading="lazy"><span>Iris</span></button>
+            <button type="button" role="tab" data-c="yoko" aria-selected="true"><img src="assets/yoko.webp" width="431" height="778" alt="" loading="lazy"><span>Yoko</span></button>
+            <button type="button" role="tab" data-c="theo" aria-selected="false" tabindex="-1"><img src="assets/theo.webp" width="330" height="778" alt="" loading="lazy"><span>Theo</span></button>
+            <button type="button" role="tab" data-c="remy" aria-selected="false" tabindex="-1"><img src="assets/remy.webp" width="422" height="778" alt="" loading="lazy"><span>Remy</span></button>
+          </div>
+          <button type="button" class="arrow" id="next" aria-label="Next character">→</button>
+        </div>
+      </div>
+    </div>
+    <p class="aside reveal">Each analyst works only in its own lane. Agents never message each other: every step passes through code, and every number leads back to its source.</p>
   </div>
 </section>
 
-<!-- ============ run theatre ============ -->
-<section class="band deep" id="theatre">
+<!-- ============ principles ============ -->
+<section class="principles" id="principles">
   <div class="wrap">
-    <div class="section-head reveal">
-      <p class="eyebrow">Watch a run</p>
-      <h2>The desk at work, one event at a time.</h2>
-      <p class="lede">Pick a scenario and press play. Each step is an event from DOJI's controller, replayed from its offline test desk: code fetches, the analysts report, Jev checks, Yoko asks and decides, and code sets the confidence.</p>
-    </div>
-    <div class="theatre reveal" id="th">
-      <div class="scen" role="group" aria-label="Scenario">
-        <button type="button" data-scen="clean" aria-pressed="true"><b>A clean run</b><span>Every cited number matches its entry.</span></button>
-        <button type="button" data-scen="advice" aria-pressed="false"><b>A planted "strong buy"</b><span>A headline gives orders, and a model obeys.</span></button>
-        <button type="button" data-scen="memory" aria-pressed="false"><b>A number from memory</b><span>An analyst cites a figure its entry never had.</span></button>
-      </div>
-      <div class="stage">
-        <div class="ctrlbar" id="ctrlbar"><span class="dot"></span><span class="lab">CONTROLLER</span><span class="msg" id="ctrlmsg">Ready. Press play.</span></div>
-        <div class="cast" id="cast">
-          <div class="actor" data-who="Jev"><span class="figwrap"><img src="assets/jev.webp" width="330" height="778" alt="Jev"><span class="visor" aria-hidden="true"></span></span><span class="tag">Jev<span class="r"> · checks</span></span></div>
-          <div class="actor" data-who="Iris"><span class="figwrap"><img src="assets/iris.webp" width="315" height="778" alt="Iris"></span><span class="tag">Iris<span class="r"> · technicals</span></span></div>
-          <div class="actor" data-who="Yoko"><span class="figwrap"><img src="assets/yoko.webp" width="431" height="778" alt="Yoko"></span><span class="tag">Yoko<span class="r"> · chief</span></span></div>
-          <div class="actor" data-who="Theo"><span class="figwrap"><img src="assets/theo.webp" width="330" height="778" alt="Theo"></span><span class="tag">Theo<span class="r"> · filings</span></span></div>
-          <div class="actor" data-who="Remy"><span class="figwrap"><img src="assets/remy.webp" width="422" height="778" alt="Remy"></span><span class="tag">Remy<span class="r"> · news</span></span></div>
-        </div>
-        <div class="dialog" id="dialog" aria-live="polite"><span class="who dim">The desk</span><span class="what">Seven connectors are waiting to fetch. Nobody speaks before the facts are in the ledger.</span></div>
-        <div id="resultslot"></div>
-      </div>
-      <div class="controls">
-        <button class="ctl main" type="button" id="play">▶ Play</button>
-        <button class="ctl" type="button" id="step">Step ›</button>
-        <button class="ctl" type="button" id="restart" aria-label="Restart">↺</button>
-        <button class="ctl" type="button" id="speed" aria-label="Playback speed">1×</button>
-        <div class="prog" aria-hidden="true"><i id="progbar"></i></div>
-        <span class="seqno" id="seqno">0 / 0</span>
-      </div>
-      <div class="counters">
-        <div class="counter"><span class="k">Model calls</span><div class="v" id="c-calls">0<small> / 14</small></div></div>
-        <div class="counter"><span class="k">Evidence entries</span><div class="v" id="c-ev">0</div></div>
-        <div class="counter pass"><span class="k">Jev: PASS</span><div class="v" id="c-pass">0</div></div>
-        <div class="counter fail"><span class="k">Jev: FAIL</span><div class="v" id="c-fail">0</div></div>
-      </div>
-      <div class="panels">
-        <div class="panel"><header><span>Evidence ledger</span><span>hover or tap an ID</span></header><div class="ledger" id="ledger"></div><div class="legend"><span>green edge: T1 filing</span><span>gold edge: T2 market data</span><span>dashed: unrated</span><span>dotted: no data</span></div></div>
-        <div class="panel"><header><span>Event log</span><span>event · actor</span></header><ol class="log" id="log"></ol></div>
-      </div>
-      <p class="source">Replayed from DOJI's offline test desk (<code>tests/controller_world.py</code> and its planted-instruction suite): the controller's own event stream with a scripted model and fixture data, exported by <code>scripts/site_data.py</code>. The fixture ticker shows as TEST and fixture figures as ▢, because they are test data, not real numbers. Timing is the page's; a run against a real model has not been done yet.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ============ how a run works ============ -->
-<section class="band" id="how">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <p class="eyebrow">How a run works</p>
-      <h2>Code fetches and checks. Models only argue.</h2>
-    </div>
-    <div class="stepper reveal">
-      <div class="stepbtns" role="tablist" aria-label="Run steps" id="stepbtns">
-        <button type="button" role="tab" aria-selected="true" aria-controls="sp-1" id="st-1" data-who="code"><span>1</span>Fetch</button>
-        <button type="button" role="tab" aria-selected="false" aria-controls="sp-2" id="st-2" data-who="theo iris remy" tabindex="-1"><span>2</span>Round 1</button>
-        <button type="button" role="tab" aria-selected="false" aria-controls="sp-3" id="st-3" data-who="jev" tabindex="-1"><span>3</span>Verification</button>
-        <button type="button" role="tab" aria-selected="false" aria-controls="sp-4" id="st-4" data-who="theo iris remy jev" tabindex="-1"><span>4</span>Repair</button>
-        <button type="button" role="tab" aria-selected="false" aria-controls="sp-5" id="st-5" data-who="theo iris yoko" tabindex="-1"><span>5</span>Cross-checks</button>
-        <button type="button" role="tab" aria-selected="false" aria-controls="sp-6" id="st-6" data-who="yoko code" tabindex="-1"><span>6</span>Verdict</button>
-      </div>
-      <div class="steppanel">
-        <div class="stepcast" id="stepcast" aria-hidden="true">
-          <img data-k="jev" src="assets/jev.webp" width="330" height="778" alt="" loading="lazy">
-          <img data-k="iris" src="assets/iris.webp" width="315" height="778" alt="" loading="lazy">
-          <img data-k="yoko" src="assets/yoko.webp" width="431" height="778" alt="" loading="lazy">
-          <img data-k="theo" src="assets/theo.webp" width="330" height="778" alt="" loading="lazy">
-          <img data-k="remy" src="assets/remy.webp" width="422" height="778" alt="" loading="lazy">
-          <span class="codechip" data-k="code">{ code }</span>
-        </div>
-        <div>
-          <div role="tabpanel" id="sp-1" aria-labelledby="st-1"><p class="who">Code</p><p>Seven connectors run in parallel: fundamentals, prices and technicals, news, the news gate (<code>move</code>), precedents, deals and stakes, and filing text. Every fact becomes an evidence entry. A connector still running when the fetch budget ends (20 s by default, <code>--fetch-budget</code>) is reported <code>partial</code> with what it has; nothing it finds later enters the run.</p></div>
-          <div role="tabpanel" id="sp-2" aria-labelledby="st-2" hidden><p class="who">Theo, Iris, Remy</p><p>Each analyst gets its own bundle and replies with typed claims (fact, event or analysis) and a stance for each horizon. Models have no tools: text in, text out.</p></div>
-          <div role="tabpanel" id="sp-3" aria-labelledby="st-3" hidden><p class="who">Jev, code</p><p>Every fact claim must match its cited entry on value, fact family and period. Uncited numbers, numbers from memory and advice wording fail.</p></div>
-          <div role="tabpanel" id="sp-4" aria-labelledby="st-4" hidden><p class="who">One call per analyst</p><p>An analyst with failures gets one repair call. A failure that is not corrected stays on the record and lowers confidence; a claim with advice wording is never shown.</p></div>
-          <div role="tabpanel" id="sp-5" aria-labelledby="st-5" hidden><p class="who">Code, then Yoko</p><p>When Remy cites news, code looks for a filing near that date (Theo's lane) and an abnormal price move on that date (Iris's lane). Yoko may then ask up to three questions; the answers are verified the same way.</p></div>
-          <div role="tabpanel" id="sp-6" aria-labelledby="st-6" hidden><p class="who">Yoko writes, code decides</p><p>Yoko returns a direction and a one-line reason per horizon with proof IDs. Code checks that every proof exists and passed verification, sets the confidence (low, medium or high) by fixed rules the model cannot change, runs the advice scan and renders the card. If the verdict is invalid twice, the run fails closed: "Verdict could not be produced; evidence table attached."</p></div>
-        </div>
-      </div>
-    </div>
-    <div class="facts reveal">
-      <div><span class="k">Horizons</span><p>Short 1–4 weeks, medium 3–6 months, long 1–3 years.</p></div>
-      <div><span class="k">Caps</span><p>14 model calls per run, plus 3 for your own questions.</p></div>
-      <div><span class="k">Resume and replay</span><p>The event log is the run's state: a run that stops can be resumed, and a finished run can be replayed offline from its recorded replies.</p></div>
-    </div>
+    <header class="head center reveal">
+      <p class="eyebrow">Principles</p>
+      <h2>Code decides. <em>The model writes.</em></h2>
+    </header>
+    <ol class="tenets">
+      <li class="reveal"><span class="rn">I</span><h3>Facts come from code</h3><p>Analysts cite evidence IDs. Uncited numbers and numbers from memory fail verification.</p></li>
+      <li class="reveal"><span class="rn">II</span><h3>Missing data says so</h3><p>Missing or bad data comes back as "no data", never as a guess.</p></li>
+      <li class="reveal"><span class="rn">III</span><h3>Models have no tools</h3><p>Text in, text out. All data is fetched by code before a model speaks.</p></li>
+      <li class="reveal"><span class="rn">IV</span><h3>Confidence by fixed rules</h3><p>Low, medium or high, set by code the model cannot change.</p></li>
+      <li class="reveal"><span class="rn">V</span><h3>Your machine, your AI account</h3><p>No stored credentials, no telemetry.</p></li>
+      <li class="reveal"><span class="rn">VI</span><h3>Research, not advice</h3><p>Bullish, Bearish or Neutral. Never buy, sell or hold; never a price target.</p></li>
+    </ol>
   </div>
 </section>
 
 <!-- ============ Jev game ============ -->
-<section class="band deep" id="jev">
+<section class="jev" id="jev">
   <div class="wrap">
-    <div class="section-head reveal">
-      <p class="eyebrow">Your turn</p>
-      <h2>Try to get a number past Jev.</h2>
-      <p class="lede">Build an analyst's claim about a made-up company and hand it to Jev. Every answer here was produced by DOJI's own checker (<code>trust.check_report</code>, the check the controller runs on each analyst reply) for every claim you can build. There is one way to pass and eight failure codes to find.</p>
-    </div>
+    <header class="head reveal">
+      <p class="eyebrow">A small challenge</p>
+      <h2>Try to get a number <em>past Jev.</em></h2>
+      <p class="lede">Compose a claim about a made-up company and hand it to Jev. Every verdict here comes from DOJI's own checker. There is one way to pass, and eight ways to fail.</p>
+    </header>
     <div class="game">
       <div class="jevbig reveal">
         <div class="figwrap"><img src="assets/jev.webp" width="330" height="778" alt="Jev, the verifier" id="jevimg"><span class="visor" id="bigvisor" aria-hidden="true"></span></div>
@@ -189,18 +128,18 @@
       </div>
       <div class="gamebox reveal">
         <div class="card">
-          <h4>The evidence ledger · Example Co (made up)</h4>
+          <h4>The evidence · Example Co, made up</h4>
           <div class="entries" id="entries"></div>
         </div>
         <div class="card">
-          <h4>Build the claim</h4>
+          <h4>Compose the claim</h4>
           <div class="picker" id="picker"></div>
           <div class="sentence" id="sentence" aria-live="polite"></div>
-          <div class="gamebtns"><button class="btn primary" type="button" id="check">Hand it to Jev</button><button class="btn ghost" type="button" id="surprise">Surprise me</button></div>
+          <div class="gamebtns"><button class="btn gold" type="button" id="check">Hand it to Jev</button><button class="btn line" type="button" id="surprise">Surprise me</button></div>
         </div>
         <div class="card">
-          <h4>Jev says</h4>
-          <div class="verdictbox" id="verdictbox" aria-live="polite"><p class="dim" style="font-size:14px">Nothing checked yet.</p></div>
+          <h4>Jev's verdict</h4>
+          <div class="verdictbox" id="verdictbox" aria-live="polite"><p class="muted">Nothing checked yet.</p></div>
         </div>
         <div class="card">
           <div class="codes-head"><h4>Outcomes found</h4><span class="n" id="found">0 / 9</span></div>
@@ -211,225 +150,29 @@
   </div>
 </section>
 
-<!-- ============ confidence explorer ============ -->
-<section class="band light" id="confidence">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <p class="eyebrow">How confidence is set</p>
-      <h2>Low, medium or high. Code decides, not the model.</h2>
-      <p class="lede">Set the inputs for one horizon and watch the label move. These are DOJI's confidence rules (<code>engine/confidence.py</code>) ported to your browser, and checked against the Python on all 6,480 combinations this explorer offers, reason text included.</p>
-    </div>
-    <div class="conf">
-      <div class="reveal">
-        <div class="tabs" role="group" aria-label="Horizon" id="hztabs">
-          <button type="button" data-h="short" aria-pressed="false">Short · 1–4 weeks</button>
-          <button type="button" data-h="medium" aria-pressed="true">Medium · 3–6 months</button>
-          <button type="button" data-h="long" aria-pressed="false">Long · 1–3 years</button>
-        </div>
-        <div class="inputs" id="inputs"></div>
-      </div>
-      <div class="gauge reveal" aria-live="polite">
-        <span class="lab" id="g-h">Medium-term confidence</span>
-        <div class="big" id="g-big">High</div>
-        <div><div class="meter" id="meter"><span></span><span></span><span></span></div><div class="meter-labels"><span>low</span><span style="text-align:center">medium</span><span style="text-align:right">high</span></div></div>
-        <span class="lab">Why</span>
-        <ul class="reasons" id="g-reasons"></ul>
-        <p class="source">Primary analysts: technicals for short; fundamentals and technicals for medium; fundamentals for long. News is never a primary: it can only lower confidence.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ rules ============ -->
-<section class="band" id="rules">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <p class="eyebrow">What DOJI holds to</p>
-      <h2>Code decides. The model writes.</h2>
-    </div>
-    <div class="rules">
-      <div class="rule reveal"><span class="n">01</span><b>Facts come from code</b><p>Analysts cite evidence IDs. Uncited numbers and numbers from memory fail verification.</p></div>
-      <div class="rule reveal"><span class="n">02</span><b>Missing data says so</b><p>Missing or bad data comes back as "no data", never as a guess.</p></div>
-      <div class="rule reveal"><span class="n">03</span><b>Models have no tools</b><p>Text in, text out. All data is fetched by code before a model speaks.</p></div>
-      <div class="rule reveal"><span class="n">04</span><b>Confidence by fixed rules</b><p>Low, medium or high, set by code the model cannot change.</p></div>
-      <div class="rule reveal"><span class="n">05</span><b>Your machine, your AI account</b><p>No stored credentials, no telemetry.</p></div>
-      <div class="rule reveal"><span class="n">06</span><b>Research, not advice</b><p>Bullish, Bearish or Neutral. Never buy, sell or hold; never a price target.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ sources ============ -->
-<section class="band light" id="sources">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <p class="eyebrow">Data sources and tiers</p>
-      <h2>Every fact carries its source and tier.</h2>
-      <p class="lede">Tiers run from T1 (regulatory filings) and T2 (market data) to T3 and T4 (news by publisher), with <code>company_statement</code>, <code>unrated</code>, <code>user_supplied</code> and <code>excluded</code> beside them. Only T1–T4 can support a claim; a number you type yourself is <code>user_supplied</code> and can never be a proof. A derived figure takes the weakest tier of its inputs.</p>
-    </div>
-    <div class="tbl reveal">
-      <table>
-        <thead><tr><th>Connector</th><th>Source</th><th>Tier</th></tr></thead>
-        <tbody>
-          <tr><td><code>fund</code></td><td>SEC EDGAR companyfacts and submissions (12 quarters)</td><td><span class="tier t1">T1</span></td></tr>
-          <tr><td><code>filings</code></td><td>SEC 10-K text: risk factors (Item 1A) and segments</td><td><span class="tier t1">T1</span></td></tr>
-          <tr><td><code>deals</code></td><td>SEC Schedule 13D/13G and 8-K items 1.01 and 2.01</td><td><span class="tier t1">T1</span></td></tr>
-          <tr><td><code>precedent</code></td><td>SEC 8-K item 2.02 dates plus daily prices</td><td><span class="tier t1">T1</span> <span class="tier t2">T2</span></td></tr>
-          <tr><td><code>move</code> (news gate)</td><td>SEC 8-K filings plus daily prices</td><td><span class="tier t1">T1</span> <span class="tier t2">T2</span></td></tr>
-          <tr><td><code>tech</code></td><td>Daily prices from Yahoo Finance through yfinance, an unofficial client</td><td><span class="tier t2">T2</span></td></tr>
-          <tr><td><code>news</code></td><td>GDELT DOC 2.0 headline metadata</td><td><span class="tier un">unrated</span></td></tr>
-        </tbody>
-      </table>
-    </div>
-    <div class="two">
-      <p class="note reveal"><b>News is under evaluation.</b> Headlines are unrated until the proposed publisher tier list is approved. GDELT refused every news request in the December timing runs; a 100-trial reliability test of the exact request a run sends began on 16 Dec 2026.</p>
-      <p class="note reveal">SEC requests carry your contact email and stay under SEC's 10-requests-per-second limit. Yahoo data is for personal research only. Every source's limits are in <a href="https://github.com/karan-patel11/doji/blob/main/docs/CONTEXT.md#8-data-and-connectors">CONTEXT.md §8</a>.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ============ install ============ -->
-<section class="band" id="install">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <p class="eyebrow">Install · for early testers</p>
-      <h2>One install, two names for the same command.</h2>
-      <p class="lede">Python 3.11 or newer. Developed and tested on macOS; Linux and Windows are untested.</p>
-    </div>
-    <div class="install reveal">
-      <div class="side">
-        <div>
-          <div class="cmd"><pre>pipx install git+https://github.com/karan-patel11/doji</pre><button class="copybtn" type="button">Copy</button></div>
-          <p>This installs <code>doji</code> and <code>stockdesk</code>: the same program (the Python package is still <code>stockdesk</code>).</p>
-          <p>API keys are read from your environment for the length of the process (for example <code>ANTHROPIC_API_KEY</code> or <code>OPENAI_API_KEY</code>) and are never written anywhere by DOJI.</p>
-        </div>
-        <div>
-          <div class="cmd"><pre><span class="c"># set up, check the machine, check your AI accounts</span>
-doji init
-doji doctor
-doji connect
-
-<span class="c"># one research run</span>
-doji run TICKER --adapter ID --model NAME</pre><button class="copybtn" type="button">Copy</button></div>
-          <p class="note">A run against a real model has not been done yet. See <a href="#status">Status</a>.</p>
-        </div>
-      </div>
-      <div class="tbl cmdtbl" style="margin-top:0">
-        <table>
-          <thead><tr><th>Command</th><th>What it does</th></tr></thead>
-          <tbody>
-            <tr><td>doji init</td><td>Creates the data home (<code>~/.stockdesk</code>, or <code>STOCKDESK_HOME</code>) and <code>config.env</code>. Asks for the contact email SEC requires in every request's User-Agent.</td></tr>
-            <tr><td>doji doctor [--offline]</td><td>Checks this machine's setup: one PASS / WARN / FAIL line per check, each with a fix. Also fails on any credential-shaped value in DOJI's files.</td></tr>
-            <tr><td>doji connect [--adapter ID] [--offline]</td><td>Checks which AI accounts DOJI can use: <code>anthropic</code>, <code>openai-compatible</code> (OpenAI, a Gemini API key through its OpenAI-compatible endpoint, or a local Ollama) or <code>claude-code</code> (your own installed Claude Code).</td></tr>
-            <tr><td>doji run TICKER --adapter ID --model NAME [--goal short|medium|long|all] [--fetch-budget S]</td><td>One research run. Progress goes to stderr, the verdict card to stdout.</td></tr>
-            <tr><td>doji run --resume RUN</td><td>Continues an open run from its event log; recorded replies are reused, never asked again.</td></tr>
-            <tr><td>doji run --replay RUN</td><td>Rebuilds a finished run offline from its recorded replies, with no AI account.</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-    <p class="note reveal" style="margin-top:32px">The single-source tools the connectors are built on can also be run on their own (<code>doji fund</code>, <code>tech</code>, <code>move</code>, <code>news</code>, <code>precedent</code>, <code>deals</code>, <code>filings</code>, <code>verify</code>, <code>confidence</code>, <code>evidence-table</code>); <code>doji --help</code> lists them. Not built yet: the local server with the Desk and Roundtable screens, the watch scheduler, portfolio import and purge.</p>
-  </div>
-</section>
-
-<!-- ============ status ============ -->
-<section class="band light" id="status">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <p class="eyebrow">Status · 16 Dec 2026</p>
-      <h2>Built in phases. Each phase ends at a gate.</h2>
-      <p class="lede">The phases are in <a href="https://github.com/karan-patel11/doji/blob/main/docs/BUILD_PLAN.md">BUILD_PLAN.md</a>; <a href="https://github.com/karan-patel11/doji/blob/main/docs/STATUS.md">STATUS.md</a> is the current record.</p>
-    </div>
-    <div class="stats">
-      <div class="stat reveal"><span class="n" data-count="998">998</span><span class="k">tests pass offline, with recorded fixtures (<code>python -m pytest -q</code>)</span></div>
-      <div class="stat reveal"><span class="n" data-count="139" data-suffix=" / 139">139 / 139</span><span class="k">typed fact faults caught by fault injection, with no false alarms on clean fixtures</span></div>
-      <div class="stat reveal"><span class="n" data-count="7">7</span><span class="k">connectors fetching in parallel</span></div>
-      <div class="stat reveal"><span class="n" data-count="14">14</span><span class="k">model calls at most per run, plus 3 for your own questions</span></div>
-    </div>
-    <ol class="track reveal">
-      <li><span class="ph">B0</span><span class="what">Consolidation</span><span class="state done">Done</span></li>
-      <li><span class="ph">B1</span><span class="what">Event log and run store</span><span class="state done">Done</span></li>
-      <li><span class="ph">B2</span><span class="what">Trust layer</span><span class="state done">Done</span></li>
-      <li><span class="ph">B3</span><span class="what">Connectors</span><span class="state done">Done</span></li>
-      <li><span class="ph">B4</span><span class="what">AI adapters, <code>doji connect</code>, <code>doji doctor</code></span><span class="state done">Done</span></li>
-      <li class="cur"><span class="ph">B5</span><span class="what">The run controller: offline gate passed with a scripted model. No run against a real model yet.</span><span class="state part">Offline gate passed</span></li>
-    </ol>
-  </div>
-</section>
-
-<!-- ============ verified ============ -->
-<section class="band" id="verified">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <p class="eyebrow">What is verified and what is not</p>
-      <h2>Checked offline. Not yet run against a real model.</h2>
-    </div>
-    <div class="tbl vt reveal">
-      <table>
-        <thead><tr><th><span class="ver">Verified</span></th><th>How</th></tr></thead>
-        <tbody>
-          <tr><td>A full run gives the expected card, every event is valid against the event contract, and each analyst sees only its lane</td><td>Offline, scripted model</td></tr>
-          <tr><td>Kill and resume at every event after the fetch phase gives the same card; replay is byte-identical</td><td>Offline, scripted model</td></tr>
-          <tr><td>Planted instructions in a headline, advice from a model, numbers from memory and other lanes' IDs are caught</td><td>Offline, scripted model</td></tr>
-          <tr><td>Fault injection: 139 of 139 typed fact faults caught, with no false alarms on clean fixtures</td><td>Offline</td></tr>
-          <tr><td>No other provider's key reaches the Claude Code process; key shapes are redacted from errors and output</td><td>Offline, mocked transports</td></tr>
-          <tr><td>Precedent, deals and filings against live SEC data</td><td>NKE, AAPL, JPM and XOM, December 2026</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <div class="tbl vt reveal">
-      <table>
-        <thead><tr><th><span class="unv">Not verified yet</span></th><th>Why it matters</th></tr></thead>
-        <tbody>
-          <tr><td>A run against a real model</td><td>Whether real models follow the reply formats, and how often a repair is needed, is unmeasured</td></tr>
-          <tr><td>Live runs of fund, tech, news and move inside the engine</td><td>Checked offline only</td></tr>
-          <tr><td>GDELT news</td><td>Refused every news request in the December timing runs; reliability test under way</td></tr>
-          <tr><td>The 20 s fetch budget</td><td>Proposed from one day of timings</td></tr>
-          <tr><td>Filing-section finding beyond NKE, AAPL, JPM and XOM</td><td>Other 10-K layouts untested</td></tr>
-          <tr><td>Linux and Windows</td><td>Untested</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="note reveal" style="margin-top:24px">The full list is under UNVERIFIED in <a href="https://github.com/karan-patel11/doji/blob/main/docs/BACKEND.md">BACKEND.md</a>.</p>
-  </div>
-</section>
-
 <!-- ============ faq ============ -->
-<section class="band" id="faq" style="padding-top:24px">
+<section class="faq" id="faq">
   <div class="wrap faqwrap">
-    <div class="section-head reveal"><p class="eyebrow">Questions</p><h2>Before you ask.</h2></div>
-    <div class="faq reveal">
-      <details><summary>Will DOJI tell me when to buy or sell?</summary><p>No. DOJI is research only: directions are Bullish, Bearish or Neutral, and it never says buy, sell or hold and never gives price targets. An advice scan in code blocks that wording, as the planted "strong buy" run above shows.</p></details>
-      <details><summary>How will I know a number is checked?</summary><p>Every number comes from code and carries an evidence ID such as <span class="id">E12</span>, with its source and tier. Jev checks each cited number against its entry before anything reaches you; missing or bad data comes back as "no data".</p></details>
-      <details><summary>Where does my data go?</summary><p>DOJI runs on your own machine with your own AI account. It stores no credentials and sends no telemetry; API keys are read from your environment for the length of the process.</p></details>
-      <details><summary>Are the runs on this page real?</summary><p>The events are DOJI's own: its controller produced them on the offline test desk, with a scripted model and fixture data. That is why the ticker shows as TEST and the figures are hidden. A run against a real model has not been done yet.</p></details>
-      <details><summary>When can I try it?</summary><p>The code is open now for early testers (see <a href="#install">Install</a>). A run against a real model has not been done yet, so treat it as a preview until it has.</p></details>
+    <header class="head reveal">
+      <p class="eyebrow">Questions</p>
+      <h2>Before you <em>ask.</em></h2>
+    </header>
+    <div class="qa reveal">
+      <details><summary>Will DOJI tell me when to buy or sell?</summary><p>No. DOJI is research only: directions are Bullish, Bearish or Neutral, and it never says buy, sell or hold and never gives price targets. An advice scan in code blocks that wording.</p></details>
+      <details><summary>How will I know a number is checked?</summary><p>Every number comes from code and carries an evidence ID such as <span class="id">E12</span>, with its source. Jev checks each cited number against its entry before anything reaches you; missing or bad data comes back as "no data".</p></details>
+      <details><summary>Where does my data go?</summary><p>DOJI runs on your own machine with your own AI account. It stores no credentials and sends no telemetry.</p></details>
+      <details><summary>When can I try it?</summary><p>DOJI has not launched yet. Follow the repository on <a href="https://github.com/karan-patel11/doji">GitHub</a> to hear when it does.</p></details>
     </div>
   </div>
 </section>
 
 <!-- ============ legal ============ -->
-<section class="band light" id="legal">
+<section class="legal" id="legal">
   <div class="wrap">
-    <div class="section-head reveal">
-      <p class="eyebrow">License, trademarks and disclaimer</p>
-      <h2>Open code. Research only.</h2>
-    </div>
-    <div class="legal">
+    <div class="cols">
       <div class="reveal"><h4>License</h4><p>DOJI is licensed under the GNU Affero General Public License, version 3 only (<code>AGPL-3.0-only</code>). <a href="https://github.com/karan-patel11/doji/blob/main/LICENSE">Read the license</a>.</p></div>
       <div class="reveal"><h4>Trademarks</h4><p>DOJI and KAPS are names used by the project's owner. The license covers the code, not the names, the logo or the crew art. SEC EDGAR, Yahoo Finance, GDELT, Anthropic, Claude, OpenAI, Gemini and Ollama belong to their owners; DOJI is not affiliated with or endorsed by any of them.</p></div>
       <div class="reveal"><h4>Disclaimer</h4><p>DOJI is a research tool, not an investment adviser, broker or signal service, and nothing it shows is a recommendation to buy, sell or hold any security. It can be wrong, incomplete or out of date, and data from third-party sources may contain errors. Check the sources yourself before you rely on anything. You are responsible for your own decisions.</p><p class="end">Research only, not financial advice.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ origins ============ -->
-<section class="band" id="origins">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <p class="eyebrow">Origins</p>
-      <h2>DOJI grew out of Stock Desk.</h2>
-      <p class="lede">Stock Desk was an earlier version in which four AI agents ran the same evidence-first research inside a Slack channel. Its evidence ledger, verifier and fixed confidence rules carried over; DOJI moves the desk onto your own machine with a controller in code.</p>
-      <p class="lede">Stock Desk stays as it was: <a href="https://karan-patel11.github.io/stock-desk/">its page</a> and <a href="https://github.com/karan-patel11/stock-desk">its repository</a>.</p>
     </div>
   </div>
 </section>
@@ -438,15 +181,18 @@ doji run TICKER --adapter ID --model NAME</pre><button class="copybtn" type="but
 <footer>
   <div class="wrap">
     <img class="lock" src="assets/doji-lockup.svg" alt="DOJI by KAPS" width="1060" height="424" loading="lazy">
-    <div class="meta">
-      <p><a href="https://github.com/karan-patel11/doji">github.com/karan-patel11/doji</a> · AGPL-3.0-only · Research only, not financial advice.</p>
-      <p class="dim" style="font-size:13px">This page loads no fonts, scripts or trackers from other sites.</p>
-    </div>
+    <p class="tag">Every number cited. Every number checked in code.</p>
+    <nav class="flinks" aria-label="Footer">
+      <a href="https://github.com/karan-patel11/doji">GitHub</a>
+      <a href="https://github.com/karan-patel11/doji/blob/main/LICENSE">AGPL-3.0-only</a>
+      <a href="#legal">Disclaimer</a>
+    </nav>
+    <p class="small">DOJI grew out of Stock Desk, which stays as it was: <a href="https://karan-patel11.github.io/stock-desk/">its page</a> and <a href="https://github.com/karan-patel11/stock-desk">its repository</a>.</p>
+    <p class="small">Research only, not financial advice. This page loads no fonts, scripts or trackers from other sites.</p>
   </div>
 </footer>
 
 <script src="data.js"></script>
-<script src="confidence.js"></script>
 <script src="site.js"></script>
 </body>
 </html>
