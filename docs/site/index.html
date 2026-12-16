@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>DOJI by KAPS · launching soon</title>
-<meta name="description" content="DOJI is a local, open-source equity research tool: every number cited, every number checked in code. Launching soon. Research only, not financial advice.">
+<meta name="description" content="DOJI is a local, open-source equity research tool: every number cited, every number checked in code. Watch the crew work a run, then try to get a number past Jev. Launching soon. Research only, not financial advice.">
 <meta name="theme-color" content="#0B1D16">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/favicon.ico" sizes="any">
@@ -17,220 +17,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<style>
-/* Plain CSS, system fonts only: this page loads nothing from any other site. Colours from the DOJI brand kit. */
-:root {
-  --night: #0B1D16;        /* deep dark charcoal */
-  --forest: #0E3B2C;       /* deep forest green */
-  --paper: #F8F6F1;        /* warm alabaster */
-  --ink: #0B1D16;
-  --ink-soft: #4a5a52;
-  --mist: #F8F6F1;
-  --mist-soft: rgba(248,246,241,.70);
-  --mist-faint: rgba(248,246,241,.44);
-  --line-dark: rgba(248,246,241,.12);
-  --line-light: rgba(11,29,22,.12);
-  --gold: #C5A059;         /* muted metallic gold */
-  --gold-ink: #7d6430;
-  --pass: #7fbf8e;
-  --pass-ink: #2f6b45;
-  --warn: #dba65e;
-  --warn-ink: #8a5a1c;
-  --display: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
-  --body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
-  color-scheme: dark;
-}
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body { margin: 0; background: var(--night); color: var(--mist); font-family: var(--body); font-size: 16px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
-body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--night); }
-section[id], main[id] { scroll-margin-top: 76px; }
-a { color: inherit; text-underline-offset: 3px; }
-p { margin: 0; }
-img { display: block; max-width: 100%; height: auto; }
-.wrap { max-width: 1120px; margin: 0 auto; padding-left: max(18px, env(safe-area-inset-left, 0px)); padding-right: max(18px, env(safe-area-inset-right, 0px)); }
-.band { padding-block: 88px; }
-.band.light { background: var(--paper); color: var(--ink); }
-.eyebrow { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; font-weight: 600; color: var(--mist-soft); }
-.light .eyebrow { color: var(--ink-soft); }
-h1, h2, h3 { font-family: var(--display); font-weight: 400; text-wrap: balance; margin: 0; }
-h1 { font-size: clamp(40px, 6.4vw, 76px); line-height: 1.04; letter-spacing: -0.02em; }
-h2 { font-size: clamp(32px, 4.6vw, 54px); line-height: 1.08; letter-spacing: -0.015em; }
-h3 { font-size: 24px; line-height: 1.2; }
-h4 { margin: 0; font-size: 16px; font-weight: 600; }
-.dim { color: var(--mist-faint); }
-.lede { font-size: 19px; color: var(--mist-soft); max-width: 62ch; }
-.light .lede { color: var(--ink-soft); }
-code, .mono { font-family: var(--mono); font-size: .88em; }
-.id { font-family: var(--mono); font-size: .9em; color: var(--gold); }
-.section-head { display: grid; gap: 16px; max-width: 780px; }
-.note { font-size: 14.5px; color: var(--mist-soft); border-left: 2px solid var(--gold); padding-left: 14px; }
-.light .note { color: var(--ink-soft); border-left-color: var(--gold-ink); }
-
-/* nav */
-.nav { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: rgba(11,29,22,.92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line-dark); }
-.nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 10px; }
-.brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font-family: var(--display); font-size: 22px; letter-spacing: .1em; }
-.brand img { width: 34px; height: 34px; object-fit: contain; }
-.pills { display: flex; gap: 2px; padding: 4px; border: 1px solid var(--line-dark); border-radius: 999px; background: rgba(255,255,255,.04); flex-wrap: wrap; }
-.pills a { text-decoration: none; font-size: 13.5px; padding: 6px 13px; border-radius: 999px; color: var(--mist-soft); }
-.pills a:hover, .pills a:focus-visible { color: var(--mist); background: rgba(255,255,255,.08); outline: none; }
-.btn { display: inline-flex; align-items: center; gap: 8px; font: 500 15px/1 var(--body); padding: 14px 22px; border-radius: 999px; text-decoration: none; border: 1px solid transparent; cursor: pointer; }
-.btn.primary { background: var(--gold); color: var(--night); }
-.btn.ghost { border-color: var(--line-dark); color: var(--mist); background: rgba(255,255,255,.05); }
-.nav .btn { padding: 10px 16px; font-size: 14px; }
-.btn:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
-@media (max-width: 900px) { .pills { display: none; } }
-
-/* hero: launching soon */
-.hero { position: relative; overflow: hidden; padding-block: 72px 48px; text-align: center; }
-.hero::before { content: ""; position: absolute; inset: 0; pointer-events: none; background:
-  radial-gradient(55% 60% at 50% 0%, rgba(14,59,44,.95), transparent 72%),
-  radial-gradient(30% 40% at 85% 30%, rgba(197,160,89,.08), transparent 70%); }
-.hero .wrap { position: relative; display: grid; justify-items: center; gap: 26px; }
-.lockup { width: min(520px, 86vw); }
-.soon { display: inline-flex; align-items: center; gap: 10px; font-size: 13px; letter-spacing: .16em; text-transform: uppercase; font-weight: 600; color: var(--gold); border: 1px solid rgba(197,160,89,.45); border-radius: 999px; padding: 7px 16px; }
-.soon i { width: 8px; height: 8px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 4px rgba(197,160,89,.18); }
-.hero h1 { max-width: 16ch; }
-.hero .lede { margin-inline: auto; }
-.cta { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
-.chips { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
-.chip { font-size: 13px; padding: 5px 12px; border-radius: 999px; border: 1px solid var(--line-dark); color: var(--mist-soft); }
-.chip.ok { color: var(--pass); border-color: rgba(127,191,142,.4); }
-.chip.wait { color: var(--warn); border-color: rgba(219,166,94,.4); }
-.disc { font-size: 12.5px; color: var(--mist-faint); letter-spacing: .04em; }
-
-/* meet the crew: pick a character */
-.meet { padding-block: 8px 72px; text-align: center; }
-.meet fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
-.meet legend { margin: 0 auto; font-size: 12px; letter-spacing: .16em; text-transform: uppercase; font-weight: 600; color: var(--gold); }
-.hint { font-size: 13px; color: var(--mist-faint); margin-top: 6px; }
-.lineup { width: min(100%, 960px); margin: 22px auto 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); align-items: end; position: relative; isolation: isolate; }
-.lineup::before { content: ""; position: absolute; inset: -8% -18% 38px; z-index: -1; background: radial-gradient(ellipse at 50% 82%, rgba(197,160,89,.30), transparent 58%), radial-gradient(ellipse at 50% 70%, rgba(14,59,44,.95), transparent 72%); border-bottom: 1px solid rgba(197,160,89,.35); }
-.lineup label { position: relative; display: flex; flex-direction: column; align-items: center; min-width: 0; cursor: pointer; }
-.lineup label::before { content: ""; position: absolute; bottom: 40px; width: 80%; height: 5%; background: radial-gradient(ellipse, rgba(0,0,0,.7), transparent 70%); z-index: -1; }
-.lineup input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
-.lineup img { height: min(36vw, 360px); width: auto; max-width: 100%; object-fit: contain; pointer-events: none; transition: transform .2s ease, filter .2s ease; filter: saturate(.85) brightness(.85); }
-.lineup label:hover img, .lineup input:checked ~ img { filter: none; transform: translateY(-4px); }
-.lineup span { height: 38px; padding-top: 8px; min-width: 70%; font-size: clamp(13px, 2vw, 16px); color: var(--mist-soft); border-top: 2px solid transparent; }
-.lineup label:hover span, .lineup input:checked ~ span { color: var(--gold); border-color: var(--gold); }
-.lineup input:focus-visible ~ span { outline: 2px solid var(--mist); outline-offset: 2px; }
-.profile { width: min(100%, 640px); margin: 26px auto 0; min-height: 120px; }
-.profile h3 { font-size: 32px; }
-.profile small { display: inline-block; vertical-align: middle; margin-left: 10px; font: 600 11px/1.4 var(--body); letter-spacing: .14em; text-transform: uppercase; color: var(--gold); }
-.profile p { color: var(--mist-soft); margin-top: 10px; }
-.profile article + article { margin-top: 22px; }
-@supports selector(:has(*)) {
-  .profile article { display: none; margin: 0 !important; }
-  fieldset:has([value=jev]:checked) #p-jev, fieldset:has([value=iris]:checked) #p-iris, fieldset:has([value=yoko]:checked) #p-yoko, fieldset:has([value=theo]:checked) #p-theo, fieldset:has([value=remy]:checked) #p-remy { display: block; }
-}
-.lanes { max-width: 62ch; margin: 28px auto 0; font-size: 15px; color: var(--mist-faint); }
-@media (prefers-reduced-motion: reduce) { .lineup img { transition: none; } }
-
-/* faq */
-.faqwrap { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 40px; align-items: start; }
-.faq details { padding: 18px 0; border-bottom: 1px solid var(--line-dark); }
-.faq details:first-child { padding-top: 0; }
-.faq summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 12px; font-weight: 600; }
-.faq summary::-webkit-details-marker { display: none; }
-.faq summary::after { content: "+"; color: var(--gold); }
-.faq details[open] summary::after { content: "−"; }
-.faq summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
-.faq p { margin-top: 10px; color: var(--mist-soft); }
-@media (max-width: 860px) { .faqwrap { grid-template-columns: 1fr; gap: 24px; } }
-
-/* rules */
-.rules { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; background: var(--line-dark); border: 1px solid var(--line-dark); border-radius: 16px; overflow: hidden; margin-top: 44px; }
-.rules div { background: var(--night); padding: 22px; display: grid; gap: 6px; align-content: start; }
-.rules b { font-weight: 600; font-size: 15.5px; }
-.rules p { font-size: 14.5px; color: var(--mist-soft); }
-@media (max-width: 860px) { .rules { grid-template-columns: 1fr; } }
-
-/* steps */
-.steps { list-style: none; margin: 44px 0 0; padding: 0; border-top: 1px solid var(--line-dark); }
-.steps li { display: grid; grid-template-columns: 56px minmax(0, .8fr) minmax(0, 1.4fr); gap: 24px; padding-block: 26px; border-bottom: 1px solid var(--line-dark); align-items: start; }
-.steps .num { font-family: var(--display); font-size: 30px; line-height: 1; color: var(--gold); }
-.steps h3 { font-size: 23px; }
-.steps .who { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--mist-faint); margin-top: 6px; }
-.steps p { color: var(--mist-soft); font-size: 15.5px; }
-@media (max-width: 760px) { .steps li { grid-template-columns: 40px minmax(0, 1fr); } .steps li > p { grid-column: 2; } }
-.jevrow { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; align-items: center; margin-top: 44px; }
-.jevrow img { border-radius: 16px; border: 1px solid var(--line-dark); }
-.jevrow .txt { display: grid; gap: 14px; }
-.jevrow p { color: var(--mist-soft); }
-@media (max-width: 860px) { .jevrow { grid-template-columns: 1fr; } }
-.facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; background: var(--line-dark); border: 1px solid var(--line-dark); border-radius: 16px; overflow: hidden; margin-top: 40px; }
-.facts div { background: var(--night); padding: 22px; display: grid; gap: 6px; align-content: start; }
-.facts .k { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--mist-faint); }
-.facts p { color: var(--mist-soft); font-size: 15px; }
-@media (max-width: 860px) { .facts { grid-template-columns: 1fr; } }
-
-/* tables */
-.tbl { overflow-x: auto; margin-top: 28px; border: 1px solid var(--line-dark); border-radius: 14px; }
-table { border-collapse: collapse; width: 100%; font-size: 14.5px; min-width: 560px; }
-th, td { text-align: left; padding: 13px 16px; border-bottom: 1px solid var(--line-dark); vertical-align: top; }
-th { font-weight: 600; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--mist-faint); }
-tr:last-child td { border-bottom: 0; }
-td code { white-space: nowrap; }
-.light .tbl { border-color: var(--line-light); background: #fff; }
-.light th, .light td { border-color: var(--line-light); }
-.light th { color: var(--ink-soft); }
-.tier { font: 500 12px var(--mono); padding: 2px 8px; border-radius: 6px; border: 1px solid var(--line-light); white-space: nowrap; }
-.tier.t1 { border-color: rgba(47,107,69,.5); color: var(--pass-ink); }
-.tier.t2 { border-color: rgba(125,100,48,.5); color: var(--gold-ink); }
-.tier.un { color: var(--ink-soft); }
-.two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; margin-top: 24px; }
-@media (max-width: 900px) { .two { grid-template-columns: 1fr; gap: 20px; } }
-
-/* install */
-.cmd { display: flex; align-items: stretch; gap: 8px; min-width: 0; }
-.cmd pre { flex: 1; min-width: 0; margin: 0; background: #06120d; color: var(--mist); border: 1px solid var(--line-dark); font-family: var(--mono); font-size: 13.5px; line-height: 1.6; padding: 14px 16px; border-radius: 10px; white-space: pre-wrap; overflow-wrap: anywhere; }
-.cmd pre .c { color: var(--mist-faint); }
-.copybtn { font: 500 12.5px var(--body); border: 1px solid var(--line-dark); background: rgba(255,255,255,.06); color: var(--mist); border-radius: 10px; padding: 0 14px; cursor: pointer; flex: 0 0 auto; }
-.copybtn:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
-.install { display: grid; gap: 28px; margin-top: 40px; }
-.install .side { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px 40px; align-items: start; min-width: 0; }
-.install .side > div { display: grid; gap: 16px; align-content: start; min-width: 0; }
-.install .side p { color: var(--mist-soft); font-size: 15.5px; }
-.cmdtbl td:first-child { font-family: var(--mono); font-size: 13px; color: var(--mist); width: 42%; }
-.cmdtbl td { color: var(--mist-soft); }
-@media (max-width: 900px) { .install .side { grid-template-columns: 1fr; } }
-
-/* status */
-.track { list-style: none; margin: 40px 0 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; }
-.track li { border: 1px solid var(--line-light); background: #fff; border-radius: 14px; padding: 16px; display: grid; gap: 6px; align-content: start; min-width: 0; }
-.track .ph { font: 600 13px var(--mono); }
-.track .what { font-size: 14px; color: var(--ink-soft); }
-.state { justify-self: start; font-size: 12px; font-weight: 600; padding: 2px 10px; border-radius: 999px; border: 1px solid currentColor; }
-.state.done { color: var(--pass-ink); }
-.state.part { color: var(--warn-ink); }
-.track li.cur { border-color: var(--warn-ink); }
-@media (max-width: 1000px) { .track { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-@media (max-width: 560px) { .track { grid-template-columns: 1fr; } }
-.statline { margin-top: 22px; font-size: 15px; color: var(--ink-soft); }
-.statline b { color: var(--ink); font-weight: 600; }
-
-/* verified */
-.ver { color: var(--pass); }
-.unv { color: var(--warn); }
-.vt td:first-child { width: 58%; }
-.vt td:last-child { color: var(--mist-soft); }
-
-/* legal */
-.legal { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 40px; }
-.legal div { background: #fff; border: 1px solid var(--line-light); border-radius: 16px; padding: 22px; display: grid; gap: 10px; align-content: start; min-width: 0; }
-.legal p { font-size: 15px; color: var(--ink-soft); }
-.legal .end { color: var(--ink); font-weight: 600; }
-@media (max-width: 900px) { .legal { grid-template-columns: 1fr; } }
-
-footer { border-top: 1px solid var(--line-dark); padding-block: 44px; }
-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 18px 32px; align-items: center; }
-footer .lock { width: 200px; }
-footer .meta { display: grid; gap: 6px; }
-footer p { color: var(--mist-soft); font-size: 14px; }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-</style>
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
 <header class="nav">
@@ -238,11 +25,11 @@ footer p { color: var(--mist-soft); font-size: 14px; }
     <a class="brand" href="#top"><img src="assets/doji-mark.svg" alt="" width="34" height="34">DOJI</a>
     <nav class="pills" aria-label="Sections">
       <a href="#crew">The crew</a>
-      <a href="#run">How a run works</a>
-      <a href="#sources">Sources</a>
+      <a href="#theatre">Watch a run</a>
+      <a href="#jev">Beat Jev</a>
+      <a href="#confidence">Confidence</a>
       <a href="#install">Install</a>
       <a href="#status">Status</a>
-      <a href="#verified">Verified</a>
       <a href="#faq">Questions</a>
     </nav>
     <a class="btn ghost" href="https://github.com/karan-patel11/doji">GitHub</a>
@@ -250,8 +37,10 @@ footer p { color: var(--mist-soft); font-size: 14px; }
 </header>
 
 <main id="top">
-<section class="hero">
+<!-- ============ hero + crew ============ -->
+<section class="hero" id="hero">
   <div class="wrap">
+    <div class="hero-copy">
     <img class="lockup" src="assets/doji-lockup.svg" alt="DOJI by KAPS" width="1060" height="424">
     <span class="soon"><i aria-hidden="true"></i>Launching soon</span>
     <h1>Every number cited. <span class="dim">Every number checked in code.</span></h1>
@@ -262,77 +51,122 @@ footer p { color: var(--mist-soft); font-size: 14px; }
       <span class="chip wait">No run against a real model yet</span>
     </div>
     <div class="cta">
-      <a class="btn primary" href="https://github.com/karan-patel11/doji">Follow on GitHub</a>
-      <a class="btn ghost" href="#status">What is built so far</a>
+      <a class="btn primary" href="#theatre">▶ Watch the crew work a run</a>
+      <a class="btn ghost" href="#jev">Try to get a number past Jev</a>
     </div>
     <p class="disc">Research only, not financial advice.</p>
-  </div>
-</section>
-
-<section class="meet" id="crew">
-  <div class="wrap">
-    <fieldset>
-      <legend>Meet the crew</legend>
-      <p class="hint">Select a character to see their lane.</p>
-      <div class="lineup">
-        <label><input type="radio" name="agent" value="jev" aria-label="Jev, Verifier"><img src="assets/jev.webp" width="330" height="778" alt="Jev, a gold robot with a blank black visor, holding a stamp and a clipboard."><span>Jev</span></label>
-        <label><input type="radio" name="agent" value="iris" aria-label="Iris, Technicals"><img src="assets/iris.webp" width="315" height="778" alt="Iris in cobalt blue, studying a candlestick chart on a tablet."><span>Iris</span></label>
-        <label><input type="radio" name="agent" value="yoko" aria-label="Yoko, Chief" checked><img src="assets/yoko.webp" width="431" height="778" alt="Yoko in a dark coat and gold-trimmed hat, directing the team."><span>Yoko</span></label>
-        <label><input type="radio" name="agent" value="theo" aria-label="Theo, Fundamentals"><img src="assets/theo.webp" width="330" height="778" alt="Theo in sage green, writing in a ledger through round glasses."><span>Theo</span></label>
-        <label><input type="radio" name="agent" value="remy" aria-label="Remy, News and events"><img src="assets/remy.webp" width="422" height="778" alt="Remy in burnt orange, sharing a discovery."><span>Remy</span></label>
-      </div>
-      <div class="profile" aria-live="polite">
-        <article id="p-jev"><h3>Jev <small>Verifier · code only, not a model</small></h3><p>Checks every number an analyst cites against its evidence entry, on value, fact and period, scans for advice wording, and stamps PASS or FAIL.</p></article>
-        <article id="p-iris"><h3>Iris <small>Technicals</small></h3><p>Price, volume and tested technical signals from daily prices. When Remy cites news, code looks for an abnormal price move on that date in Iris's lane.</p></article>
-        <article id="p-yoko"><h3>Yoko <small>Chief</small></h3><p>Runs the debate, asks 0–3 follow-up questions and writes the verdict: Bullish, Bearish or Neutral for each horizon, with proof IDs. Code, not Yoko, sets the confidence.</p></article>
-        <article id="p-theo"><h3>Theo <small>Fundamentals</small></h3><p>SEC filings and financials. When Remy cites news, code looks for a filing near that date in Theo's lane.</p></article>
-        <article id="p-remy"><h3>Remy <small>News and events</small></h3><p>News headlines and company events. Headlines stay unrated until the proposed publisher tier list is approved.</p></article>
-      </div>
-      <p class="lanes">In round 1 each analyst sees only its own lane's evidence. Agents never message each other: every step goes through the controller as an event in the run's log.</p>
-    </fieldset>
-  </div>
-</section>
-
-<section class="band" id="rules" style="padding-top:40px">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">What DOJI holds to</p>
-      <h2>Code decides. The model writes.</h2>
     </div>
-    <div class="rules">
-      <div><b>Facts come from code</b><p>Analysts cite evidence IDs. Uncited numbers and numbers from memory fail verification.</p></div>
-      <div><b>Missing data says so</b><p>Missing or bad data comes back as "no data", never as a guess.</p></div>
-      <div><b>Models have no tools</b><p>Text in, text out. All data is fetched by code before a model speaks.</p></div>
-      <div><b>Confidence by fixed rules</b><p>Low, medium or high, set by code the model cannot change.</p></div>
-      <div><b>Your machine, your AI account</b><p>No stored credentials, no telemetry.</p></div>
-      <div><b>Research, not advice</b><p>Bullish, Bearish or Neutral. Never buy, sell or hold; never a price target.</p></div>
+
+    <div class="crew" id="crew">
+      <fieldset>
+        <legend>Meet the crew</legend>
+        <p class="hint">Pick a character. Arrow keys work too.</p>
+        <div class="lineup" id="lineup">
+          <label style="--d:0s"><input type="radio" name="agent" value="jev" aria-label="Jev, Verifier"><span class="fig"><span class="bubble">I'm not a model. I check every number and stamp PASS or FAIL.</span><img src="assets/jev.webp" width="330" height="778" alt="Jev, a gold robot with a blank black visor, holding a stamp and a clipboard."></span><span class="name">Jev</span></label>
+          <label style="--d:-1s"><input type="radio" name="agent" value="iris" aria-label="Iris, Technicals"><span class="fig"><span class="bubble">Price, volume and tested technical signals. That's my lane.</span><img src="assets/iris.webp" width="315" height="778" alt="Iris in cobalt blue, studying a candlestick chart on a tablet."></span><span class="name">Iris</span></label>
+          <label style="--d:-2s"><input type="radio" name="agent" value="yoko" aria-label="Yoko, Chief" checked><span class="fig"><span class="bubble">I run the debate and write the verdict. Code sets the confidence, not me.</span><img src="assets/yoko.webp" width="431" height="778" alt="Yoko in a dark coat and gold-trimmed hat, directing the team."></span><span class="name">Yoko</span></label>
+          <label style="--d:-3s"><input type="radio" name="agent" value="theo" aria-label="Theo, Fundamentals"><span class="fig"><span class="bubble">SEC filings and financials. Every figure I give carries its evidence ID.</span><img src="assets/theo.webp" width="330" height="778" alt="Theo in sage green, writing in a ledger through round glasses."></span><span class="name">Theo</span></label>
+          <label style="--d:-4s"><input type="radio" name="agent" value="remy" aria-label="Remy, News and events"><span class="fig"><span class="bubble">Headlines and company events. News can only lower confidence, never raise it.</span><img src="assets/remy.webp" width="422" height="778" alt="Remy in burnt orange, sharing a discovery."></span><span class="name">Remy</span></label>
+        </div>
+        <div class="profile" aria-live="polite">
+          <article id="p-jev"><h3>Jev <small>Verifier · code only, not a model</small></h3><p>Checks every number an analyst cites against its evidence entry, on value, fact and period, scans for advice wording, and stamps PASS or FAIL.</p></article>
+          <article id="p-iris"><h3>Iris <small>Technicals</small></h3><p>Price, volume and tested technical signals from daily prices. When Remy cites news, code looks for an abnormal price move on that date in Iris's lane.</p></article>
+          <article id="p-yoko"><h3>Yoko <small>Chief</small></h3><p>Runs the debate, asks 0–3 follow-up questions and writes the verdict: Bullish, Bearish or Neutral for each horizon, with proof IDs. Code, not Yoko, sets the confidence.</p></article>
+          <article id="p-theo"><h3>Theo <small>Fundamentals</small></h3><p>SEC filings and financials. When Remy cites news, code looks for a filing near that date in Theo's lane.</p></article>
+          <article id="p-remy"><h3>Remy <small>News and events</small></h3><p>News headlines and company events. Headlines stay unrated until the proposed publisher tier list is approved.</p></article>
+        </div>
+        <p class="lanes">In round 1 each analyst sees only its own lane's evidence. Agents never message each other: every step goes through the controller as an event in the run's log.</p>
+      </fieldset>
+    </div>
+    <a class="scrollcue" href="#theatre">Watch a run<i aria-hidden="true"></i></a>
+  </div>
+</section>
+
+<!-- ============ run theatre ============ -->
+<section class="band deep" id="theatre">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Watch a run</p>
+      <h2>The desk at work, one event at a time.</h2>
+      <p class="lede">Pick a scenario and press play. Each step is an event from DOJI's controller, replayed from its offline test desk: code fetches, the analysts report, Jev checks, Yoko asks and decides, and code sets the confidence.</p>
+    </div>
+    <div class="theatre reveal" id="th">
+      <div class="scen" role="group" aria-label="Scenario">
+        <button type="button" data-scen="clean" aria-pressed="true"><b>A clean run</b><span>Every cited number matches its entry.</span></button>
+        <button type="button" data-scen="advice" aria-pressed="false"><b>A planted "strong buy"</b><span>A headline gives orders, and a model obeys.</span></button>
+        <button type="button" data-scen="memory" aria-pressed="false"><b>A number from memory</b><span>An analyst cites a figure its entry never had.</span></button>
+      </div>
+      <div class="stage">
+        <div class="ctrlbar" id="ctrlbar"><span class="dot"></span><span class="lab">CONTROLLER</span><span class="msg" id="ctrlmsg">Ready. Press play.</span></div>
+        <div class="cast" id="cast">
+          <div class="actor" data-who="Jev"><span class="figwrap"><img src="assets/jev.webp" width="330" height="778" alt="Jev"><span class="visor" aria-hidden="true"></span></span><span class="tag">Jev<span class="r"> · checks</span></span></div>
+          <div class="actor" data-who="Iris"><span class="figwrap"><img src="assets/iris.webp" width="315" height="778" alt="Iris"></span><span class="tag">Iris<span class="r"> · technicals</span></span></div>
+          <div class="actor" data-who="Yoko"><span class="figwrap"><img src="assets/yoko.webp" width="431" height="778" alt="Yoko"></span><span class="tag">Yoko<span class="r"> · chief</span></span></div>
+          <div class="actor" data-who="Theo"><span class="figwrap"><img src="assets/theo.webp" width="330" height="778" alt="Theo"></span><span class="tag">Theo<span class="r"> · filings</span></span></div>
+          <div class="actor" data-who="Remy"><span class="figwrap"><img src="assets/remy.webp" width="422" height="778" alt="Remy"></span><span class="tag">Remy<span class="r"> · news</span></span></div>
+        </div>
+        <div class="dialog" id="dialog" aria-live="polite"><span class="who dim">The desk</span><span class="what">Seven connectors are waiting to fetch. Nobody speaks before the facts are in the ledger.</span></div>
+        <div id="resultslot"></div>
+      </div>
+      <div class="controls">
+        <button class="ctl main" type="button" id="play">▶ Play</button>
+        <button class="ctl" type="button" id="step">Step ›</button>
+        <button class="ctl" type="button" id="restart" aria-label="Restart">↺</button>
+        <button class="ctl" type="button" id="speed" aria-label="Playback speed">1×</button>
+        <div class="prog" aria-hidden="true"><i id="progbar"></i></div>
+        <span class="seqno" id="seqno">0 / 0</span>
+      </div>
+      <div class="counters">
+        <div class="counter"><span class="k">Model calls</span><div class="v" id="c-calls">0<small> / 14</small></div></div>
+        <div class="counter"><span class="k">Evidence entries</span><div class="v" id="c-ev">0</div></div>
+        <div class="counter pass"><span class="k">Jev: PASS</span><div class="v" id="c-pass">0</div></div>
+        <div class="counter fail"><span class="k">Jev: FAIL</span><div class="v" id="c-fail">0</div></div>
+      </div>
+      <div class="panels">
+        <div class="panel"><header><span>Evidence ledger</span><span>hover or tap an ID</span></header><div class="ledger" id="ledger"></div><div class="legend"><span>green edge: T1 filing</span><span>gold edge: T2 market data</span><span>dashed: unrated</span><span>dotted: no data</span></div></div>
+        <div class="panel"><header><span>Event log</span><span>event · actor</span></header><ol class="log" id="log"></ol></div>
+      </div>
+      <p class="source">Replayed from DOJI's offline test desk (<code>tests/controller_world.py</code> and its planted-instruction suite): the controller's own event stream with a scripted model and fixture data, exported by <code>scripts/site_data.py</code>. The fixture ticker shows as TEST and fixture figures as ▢, because they are test data, not real numbers. Timing is the page's; a run against a real model has not been done yet.</p>
     </div>
   </div>
 </section>
 
-<section class="band" id="run">
+<!-- ============ how a run works ============ -->
+<section class="band" id="how">
   <div class="wrap">
-    <div class="section-head">
+    <div class="section-head reveal">
       <p class="eyebrow">How a run works</p>
       <h2>Code fetches and checks. Models only argue.</h2>
     </div>
-    <ol class="steps">
-      <li><span class="num">1</span><div><h3>Fetch</h3><p class="who">Code</p></div><p>Seven connectors run in parallel: fundamentals, prices and technicals, news, the news gate (<code>move</code>), precedents, deals and stakes, and filing text. Every fact becomes an evidence entry. A connector still running when the fetch budget ends (20 s by default, <code>--fetch-budget</code>) is reported <code>partial</code> with what it has; nothing it finds later enters the run.</p></li>
-      <li><span class="num">2</span><div><h3>Round 1</h3><p class="who">Theo, Iris, Remy</p></div><p>Each analyst gets its own bundle and replies with typed claims (fact, event or analysis) and a stance for each horizon. Models have no tools: text in, text out.</p></li>
-      <li><span class="num">3</span><div><h3>Verification</h3><p class="who">Jev, code</p></div><p>Every fact claim must match its cited entry on value, fact family and period. Uncited numbers, numbers from memory and advice wording fail.</p></li>
-      <li><span class="num">4</span><div><h3>Repair</h3><p class="who">One call per analyst</p></div><p>An analyst with failures gets one repair call. A failure that is not corrected stays on the record and lowers confidence; a claim with advice wording is never shown.</p></li>
-      <li><span class="num">5</span><div><h3>Cross-checks</h3><p class="who">Code, then Yoko</p></div><p>When Remy cites news, code looks for a filing near that date (Theo's lane) and an abnormal price move on that date (Iris's lane). Yoko may then ask up to three questions; the answers are verified the same way.</p></li>
-      <li><span class="num">6</span><div><h3>Verdict</h3><p class="who">Yoko writes, code decides</p></div><p>Yoko returns a direction and a one-line reason per horizon with proof IDs. Code checks that every proof exists and passed verification, sets the confidence (low, medium or high) by fixed rules the model cannot change, runs the advice scan and renders the card. If the verdict is invalid twice, the run fails closed: "Verdict could not be produced; evidence table attached."</p></li>
-    </ol>
-    <div class="jevrow">
-      <img src="assets/jev-pass-fail.webp" alt="Jev twice: a green tick on the visor for PASS, a red cross for FAIL" width="780" height="510" loading="lazy">
-      <div class="txt">
-        <p class="eyebrow">Jev stamps every claim</p>
-        <h3>PASS or FAIL, decided in code.</h3>
-        <p>Jev is not a model. It checks every number against its evidence entry and scans for advice wording. A failure that is not corrected stays on the record and lowers confidence.</p>
+    <div class="stepper reveal">
+      <div class="stepbtns" role="tablist" aria-label="Run steps" id="stepbtns">
+        <button type="button" role="tab" aria-selected="true" aria-controls="sp-1" id="st-1" data-who="code"><span>1</span>Fetch</button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="sp-2" id="st-2" data-who="theo iris remy" tabindex="-1"><span>2</span>Round 1</button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="sp-3" id="st-3" data-who="jev" tabindex="-1"><span>3</span>Verification</button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="sp-4" id="st-4" data-who="theo iris remy jev" tabindex="-1"><span>4</span>Repair</button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="sp-5" id="st-5" data-who="theo iris yoko" tabindex="-1"><span>5</span>Cross-checks</button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="sp-6" id="st-6" data-who="yoko code" tabindex="-1"><span>6</span>Verdict</button>
+      </div>
+      <div class="steppanel">
+        <div class="stepcast" id="stepcast" aria-hidden="true">
+          <img data-k="jev" src="assets/jev.webp" width="330" height="778" alt="" loading="lazy">
+          <img data-k="iris" src="assets/iris.webp" width="315" height="778" alt="" loading="lazy">
+          <img data-k="yoko" src="assets/yoko.webp" width="431" height="778" alt="" loading="lazy">
+          <img data-k="theo" src="assets/theo.webp" width="330" height="778" alt="" loading="lazy">
+          <img data-k="remy" src="assets/remy.webp" width="422" height="778" alt="" loading="lazy">
+          <span class="codechip" data-k="code">{ code }</span>
+        </div>
+        <div>
+          <div role="tabpanel" id="sp-1" aria-labelledby="st-1"><p class="who">Code</p><p>Seven connectors run in parallel: fundamentals, prices and technicals, news, the news gate (<code>move</code>), precedents, deals and stakes, and filing text. Every fact becomes an evidence entry. A connector still running when the fetch budget ends (20 s by default, <code>--fetch-budget</code>) is reported <code>partial</code> with what it has; nothing it finds later enters the run.</p></div>
+          <div role="tabpanel" id="sp-2" aria-labelledby="st-2" hidden><p class="who">Theo, Iris, Remy</p><p>Each analyst gets its own bundle and replies with typed claims (fact, event or analysis) and a stance for each horizon. Models have no tools: text in, text out.</p></div>
+          <div role="tabpanel" id="sp-3" aria-labelledby="st-3" hidden><p class="who">Jev, code</p><p>Every fact claim must match its cited entry on value, fact family and period. Uncited numbers, numbers from memory and advice wording fail.</p></div>
+          <div role="tabpanel" id="sp-4" aria-labelledby="st-4" hidden><p class="who">One call per analyst</p><p>An analyst with failures gets one repair call. A failure that is not corrected stays on the record and lowers confidence; a claim with advice wording is never shown.</p></div>
+          <div role="tabpanel" id="sp-5" aria-labelledby="st-5" hidden><p class="who">Code, then Yoko</p><p>When Remy cites news, code looks for a filing near that date (Theo's lane) and an abnormal price move on that date (Iris's lane). Yoko may then ask up to three questions; the answers are verified the same way.</p></div>
+          <div role="tabpanel" id="sp-6" aria-labelledby="st-6" hidden><p class="who">Yoko writes, code decides</p><p>Yoko returns a direction and a one-line reason per horizon with proof IDs. Code checks that every proof exists and passed verification, sets the confidence (low, medium or high) by fixed rules the model cannot change, runs the advice scan and renders the card. If the verdict is invalid twice, the run fails closed: "Verdict could not be produced; evidence table attached."</p></div>
+        </div>
       </div>
     </div>
-    <div class="facts">
+    <div class="facts reveal">
       <div><span class="k">Horizons</span><p>Short 1–4 weeks, medium 3–6 months, long 1–3 years.</p></div>
       <div><span class="k">Caps</span><p>14 model calls per run, plus 3 for your own questions.</p></div>
       <div><span class="k">Resume and replay</span><p>The event log is the run's state: a run that stops can be resumed, and a finished run can be replayed offline from its recorded replies.</p></div>
@@ -340,14 +174,99 @@ footer p { color: var(--mist-soft); font-size: 14px; }
   </div>
 </section>
 
+<!-- ============ Jev game ============ -->
+<section class="band deep" id="jev">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Your turn</p>
+      <h2>Try to get a number past Jev.</h2>
+      <p class="lede">Build an analyst's claim about a made-up company and hand it to Jev. Every answer here was produced by DOJI's own checker (<code>trust.check_report</code>, the check the controller runs on each analyst reply) for every claim you can build. There is one way to pass and eight failure codes to find.</p>
+    </div>
+    <div class="game">
+      <div class="jevbig reveal">
+        <div class="figwrap"><img src="assets/jev.webp" width="330" height="778" alt="Jev, the verifier" id="jevimg"><span class="visor" id="bigvisor" aria-hidden="true"></span></div>
+        <div class="stamp" id="stamp" aria-hidden="true">PASS</div>
+      </div>
+      <div class="gamebox reveal">
+        <div class="card">
+          <h4>The evidence ledger · Example Co (made up)</h4>
+          <div class="entries" id="entries"></div>
+        </div>
+        <div class="card">
+          <h4>Build the claim</h4>
+          <div class="picker" id="picker"></div>
+          <div class="sentence" id="sentence" aria-live="polite"></div>
+          <div class="gamebtns"><button class="btn primary" type="button" id="check">Hand it to Jev</button><button class="btn ghost" type="button" id="surprise">Surprise me</button></div>
+        </div>
+        <div class="card">
+          <h4>Jev says</h4>
+          <div class="verdictbox" id="verdictbox" aria-live="polite"><p class="dim" style="font-size:14px">Nothing checked yet.</p></div>
+        </div>
+        <div class="card">
+          <div class="codes-head"><h4>Outcomes found</h4><span class="n" id="found">0 / 9</span></div>
+          <div class="codes" id="codes"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ confidence explorer ============ -->
+<section class="band light" id="confidence">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">How confidence is set</p>
+      <h2>Low, medium or high. Code decides, not the model.</h2>
+      <p class="lede">Set the inputs for one horizon and watch the label move. These are DOJI's confidence rules (<code>engine/confidence.py</code>) ported to your browser, and checked against the Python on all 6,480 combinations this explorer offers, reason text included.</p>
+    </div>
+    <div class="conf">
+      <div class="reveal">
+        <div class="tabs" role="group" aria-label="Horizon" id="hztabs">
+          <button type="button" data-h="short" aria-pressed="false">Short · 1–4 weeks</button>
+          <button type="button" data-h="medium" aria-pressed="true">Medium · 3–6 months</button>
+          <button type="button" data-h="long" aria-pressed="false">Long · 1–3 years</button>
+        </div>
+        <div class="inputs" id="inputs"></div>
+      </div>
+      <div class="gauge reveal" aria-live="polite">
+        <span class="lab" id="g-h">Medium-term confidence</span>
+        <div class="big" id="g-big">High</div>
+        <div><div class="meter" id="meter"><span></span><span></span><span></span></div><div class="meter-labels"><span>low</span><span style="text-align:center">medium</span><span style="text-align:right">high</span></div></div>
+        <span class="lab">Why</span>
+        <ul class="reasons" id="g-reasons"></ul>
+        <p class="source">Primary analysts: technicals for short; fundamentals and technicals for medium; fundamentals for long. News is never a primary: it can only lower confidence.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ rules ============ -->
+<section class="band" id="rules">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">What DOJI holds to</p>
+      <h2>Code decides. The model writes.</h2>
+    </div>
+    <div class="rules">
+      <div class="rule reveal"><span class="n">01</span><b>Facts come from code</b><p>Analysts cite evidence IDs. Uncited numbers and numbers from memory fail verification.</p></div>
+      <div class="rule reveal"><span class="n">02</span><b>Missing data says so</b><p>Missing or bad data comes back as "no data", never as a guess.</p></div>
+      <div class="rule reveal"><span class="n">03</span><b>Models have no tools</b><p>Text in, text out. All data is fetched by code before a model speaks.</p></div>
+      <div class="rule reveal"><span class="n">04</span><b>Confidence by fixed rules</b><p>Low, medium or high, set by code the model cannot change.</p></div>
+      <div class="rule reveal"><span class="n">05</span><b>Your machine, your AI account</b><p>No stored credentials, no telemetry.</p></div>
+      <div class="rule reveal"><span class="n">06</span><b>Research, not advice</b><p>Bullish, Bearish or Neutral. Never buy, sell or hold; never a price target.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ sources ============ -->
 <section class="band light" id="sources">
   <div class="wrap">
-    <div class="section-head">
+    <div class="section-head reveal">
       <p class="eyebrow">Data sources and tiers</p>
       <h2>Every fact carries its source and tier.</h2>
       <p class="lede">Tiers run from T1 (regulatory filings) and T2 (market data) to T3 and T4 (news by publisher), with <code>company_statement</code>, <code>unrated</code>, <code>user_supplied</code> and <code>excluded</code> beside them. Only T1–T4 can support a claim; a number you type yourself is <code>user_supplied</code> and can never be a proof. A derived figure takes the weakest tier of its inputs.</p>
     </div>
-    <div class="tbl">
+    <div class="tbl reveal">
       <table>
         <thead><tr><th>Connector</th><th>Source</th><th>Tier</th></tr></thead>
         <tbody>
@@ -362,20 +281,21 @@ footer p { color: var(--mist-soft); font-size: 14px; }
       </table>
     </div>
     <div class="two">
-      <p class="note"><b>News is under evaluation.</b> Headlines are unrated until the proposed publisher tier list is approved. GDELT refused every news request in the December timing runs; a 100-trial reliability test of the exact request a run sends began on 16 Dec 2026.</p>
-      <p class="note">SEC requests carry your contact email and stay under SEC's 10-requests-per-second limit. Yahoo data is for personal research only. Every source's limits are in <a href="https://github.com/karan-patel11/doji/blob/main/docs/CONTEXT.md#8-data-and-connectors">CONTEXT.md §8</a>.</p>
+      <p class="note reveal"><b>News is under evaluation.</b> Headlines are unrated until the proposed publisher tier list is approved. GDELT refused every news request in the December timing runs; a 100-trial reliability test of the exact request a run sends began on 16 Dec 2026.</p>
+      <p class="note reveal">SEC requests carry your contact email and stay under SEC's 10-requests-per-second limit. Yahoo data is for personal research only. Every source's limits are in <a href="https://github.com/karan-patel11/doji/blob/main/docs/CONTEXT.md#8-data-and-connectors">CONTEXT.md §8</a>.</p>
     </div>
   </div>
 </section>
 
+<!-- ============ install ============ -->
 <section class="band" id="install">
   <div class="wrap">
-    <div class="section-head">
+    <div class="section-head reveal">
       <p class="eyebrow">Install · for early testers</p>
       <h2>One install, two names for the same command.</h2>
       <p class="lede">Python 3.11 or newer. Developed and tested on macOS; Linux and Windows are untested.</p>
     </div>
-    <div class="install">
+    <div class="install reveal">
       <div class="side">
         <div>
           <div class="cmd"><pre>pipx install git+https://github.com/karan-patel11/doji</pre><button class="copybtn" type="button">Copy</button></div>
@@ -407,18 +327,25 @@ doji run TICKER --adapter ID --model NAME</pre><button class="copybtn" type="but
         </table>
       </div>
     </div>
-    <p class="note" style="margin-top:32px">The single-source tools the connectors are built on can also be run on their own (<code>doji fund</code>, <code>tech</code>, <code>move</code>, <code>news</code>, <code>precedent</code>, <code>deals</code>, <code>filings</code>, <code>verify</code>, <code>confidence</code>, <code>evidence-table</code>); <code>doji --help</code> lists them. Not built yet: the local server with the Desk and Roundtable screens, the watch scheduler, portfolio import and purge.</p>
+    <p class="note reveal" style="margin-top:32px">The single-source tools the connectors are built on can also be run on their own (<code>doji fund</code>, <code>tech</code>, <code>move</code>, <code>news</code>, <code>precedent</code>, <code>deals</code>, <code>filings</code>, <code>verify</code>, <code>confidence</code>, <code>evidence-table</code>); <code>doji --help</code> lists them. Not built yet: the local server with the Desk and Roundtable screens, the watch scheduler, portfolio import and purge.</p>
   </div>
 </section>
 
+<!-- ============ status ============ -->
 <section class="band light" id="status">
   <div class="wrap">
-    <div class="section-head">
+    <div class="section-head reveal">
       <p class="eyebrow">Status · 16 Dec 2026</p>
       <h2>Built in phases. Each phase ends at a gate.</h2>
       <p class="lede">The phases are in <a href="https://github.com/karan-patel11/doji/blob/main/docs/BUILD_PLAN.md">BUILD_PLAN.md</a>; <a href="https://github.com/karan-patel11/doji/blob/main/docs/STATUS.md">STATUS.md</a> is the current record.</p>
     </div>
-    <ol class="track">
+    <div class="stats">
+      <div class="stat reveal"><span class="n" data-count="998">998</span><span class="k">tests pass offline, with recorded fixtures (<code>python -m pytest -q</code>)</span></div>
+      <div class="stat reveal"><span class="n" data-count="139" data-suffix=" / 139">139 / 139</span><span class="k">typed fact faults caught by fault injection, with no false alarms on clean fixtures</span></div>
+      <div class="stat reveal"><span class="n" data-count="7">7</span><span class="k">connectors fetching in parallel</span></div>
+      <div class="stat reveal"><span class="n" data-count="14">14</span><span class="k">model calls at most per run, plus 3 for your own questions</span></div>
+    </div>
+    <ol class="track reveal">
       <li><span class="ph">B0</span><span class="what">Consolidation</span><span class="state done">Done</span></li>
       <li><span class="ph">B1</span><span class="what">Event log and run store</span><span class="state done">Done</span></li>
       <li><span class="ph">B2</span><span class="what">Trust layer</span><span class="state done">Done</span></li>
@@ -426,17 +353,17 @@ doji run TICKER --adapter ID --model NAME</pre><button class="copybtn" type="but
       <li><span class="ph">B4</span><span class="what">AI adapters, <code>doji connect</code>, <code>doji doctor</code></span><span class="state done">Done</span></li>
       <li class="cur"><span class="ph">B5</span><span class="what">The run controller: offline gate passed with a scripted model. No run against a real model yet.</span><span class="state part">Offline gate passed</span></li>
     </ol>
-    <p class="statline"><b>998 tests</b> pass, offline, with recorded fixtures (<code>python -m pytest -q</code>).</p>
   </div>
 </section>
 
+<!-- ============ verified ============ -->
 <section class="band" id="verified">
   <div class="wrap">
-    <div class="section-head">
+    <div class="section-head reveal">
       <p class="eyebrow">What is verified and what is not</p>
       <h2>Checked offline. Not yet run against a real model.</h2>
     </div>
-    <div class="tbl vt">
+    <div class="tbl vt reveal">
       <table>
         <thead><tr><th><span class="ver">Verified</span></th><th>How</th></tr></thead>
         <tbody>
@@ -449,7 +376,7 @@ doji run TICKER --adapter ID --model NAME</pre><button class="copybtn" type="but
         </tbody>
       </table>
     </div>
-    <div class="tbl vt">
+    <div class="tbl vt reveal">
       <table>
         <thead><tr><th><span class="unv">Not verified yet</span></th><th>Why it matters</th></tr></thead>
         <tbody>
@@ -462,39 +389,43 @@ doji run TICKER --adapter ID --model NAME</pre><button class="copybtn" type="but
         </tbody>
       </table>
     </div>
-    <p class="note" style="margin-top:24px">The full list is under UNVERIFIED in <a href="https://github.com/karan-patel11/doji/blob/main/docs/BACKEND.md">BACKEND.md</a>.</p>
+    <p class="note reveal" style="margin-top:24px">The full list is under UNVERIFIED in <a href="https://github.com/karan-patel11/doji/blob/main/docs/BACKEND.md">BACKEND.md</a>.</p>
   </div>
 </section>
 
-<section class="band" id="faq">
+<!-- ============ faq ============ -->
+<section class="band" id="faq" style="padding-top:24px">
   <div class="wrap faqwrap">
-    <div class="section-head"><p class="eyebrow">Questions</p><h2>Before you ask.</h2></div>
-    <div class="faq">
-      <details><summary>Will DOJI tell me when to buy or sell?</summary><p>No. DOJI is research only: directions are Bullish, Bearish or Neutral, and it never says buy, sell or hold and never gives price targets. An advice scan in code blocks that wording.</p></details>
+    <div class="section-head reveal"><p class="eyebrow">Questions</p><h2>Before you ask.</h2></div>
+    <div class="faq reveal">
+      <details><summary>Will DOJI tell me when to buy or sell?</summary><p>No. DOJI is research only: directions are Bullish, Bearish or Neutral, and it never says buy, sell or hold and never gives price targets. An advice scan in code blocks that wording, as the planted "strong buy" run above shows.</p></details>
       <details><summary>How will I know a number is checked?</summary><p>Every number comes from code and carries an evidence ID such as <span class="id">E12</span>, with its source and tier. Jev checks each cited number against its entry before anything reaches you; missing or bad data comes back as "no data".</p></details>
       <details><summary>Where does my data go?</summary><p>DOJI runs on your own machine with your own AI account. It stores no credentials and sends no telemetry; API keys are read from your environment for the length of the process.</p></details>
+      <details><summary>Are the runs on this page real?</summary><p>The events are DOJI's own: its controller produced them on the offline test desk, with a scripted model and fixture data. That is why the ticker shows as TEST and the figures are hidden. A run against a real model has not been done yet.</p></details>
       <details><summary>When can I try it?</summary><p>The code is open now for early testers (see <a href="#install">Install</a>). A run against a real model has not been done yet, so treat it as a preview until it has.</p></details>
     </div>
   </div>
 </section>
 
+<!-- ============ legal ============ -->
 <section class="band light" id="legal">
   <div class="wrap">
-    <div class="section-head">
+    <div class="section-head reveal">
       <p class="eyebrow">License, trademarks and disclaimer</p>
       <h2>Open code. Research only.</h2>
     </div>
     <div class="legal">
-      <div><h4>License</h4><p>DOJI is licensed under the GNU Affero General Public License, version 3 only (<code>AGPL-3.0-only</code>). <a href="https://www.gnu.org/licenses/agpl-3.0.html">Read the license</a>.</p></div>
-      <div><h4>Trademarks</h4><p>DOJI and KAPS are names used by the project's owner. The license covers the code, not the names, the logo or the crew art. SEC EDGAR, Yahoo Finance, GDELT, Anthropic, Claude, OpenAI, Gemini and Ollama belong to their owners; DOJI is not affiliated with or endorsed by any of them.</p></div>
-      <div><h4>Disclaimer</h4><p>DOJI is a research tool, not an investment adviser, broker or signal service, and nothing it shows is a recommendation to buy, sell or hold any security. It can be wrong, incomplete or out of date, and data from third-party sources may contain errors. Check the sources yourself before you rely on anything. You are responsible for your own decisions.</p><p class="end">Research only, not financial advice.</p></div>
+      <div class="reveal"><h4>License</h4><p>DOJI is licensed under the GNU Affero General Public License, version 3 only (<code>AGPL-3.0-only</code>). <a href="https://github.com/karan-patel11/doji/blob/main/LICENSE">Read the license</a>.</p></div>
+      <div class="reveal"><h4>Trademarks</h4><p>DOJI and KAPS are names used by the project's owner. The license covers the code, not the names, the logo or the crew art. SEC EDGAR, Yahoo Finance, GDELT, Anthropic, Claude, OpenAI, Gemini and Ollama belong to their owners; DOJI is not affiliated with or endorsed by any of them.</p></div>
+      <div class="reveal"><h4>Disclaimer</h4><p>DOJI is a research tool, not an investment adviser, broker or signal service, and nothing it shows is a recommendation to buy, sell or hold any security. It can be wrong, incomplete or out of date, and data from third-party sources may contain errors. Check the sources yourself before you rely on anything. You are responsible for your own decisions.</p><p class="end">Research only, not financial advice.</p></div>
     </div>
   </div>
 </section>
 
+<!-- ============ origins ============ -->
 <section class="band" id="origins">
   <div class="wrap">
-    <div class="section-head">
+    <div class="section-head reveal">
       <p class="eyebrow">Origins</p>
       <h2>DOJI grew out of Stock Desk.</h2>
       <p class="lede">Stock Desk was an earlier version in which four AI agents ran the same evidence-first research inside a Slack channel. Its evidence ledger, verifier and fixed confidence rules carried over; DOJI moves the desk onto your own machine with a controller in code.</p>
@@ -514,20 +445,8 @@ doji run TICKER --adapter ID --model NAME</pre><button class="copybtn" type="but
   </div>
 </footer>
 
-<script>
-(function () {
-  document.querySelectorAll('.copybtn').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      var pre = btn.parentElement.querySelector('pre');
-      var text = pre.textContent.split('\n').filter(function (l) { return l.charAt(0) !== '#'; }).join('\n').trim();
-      var done = function (label) { btn.textContent = label; setTimeout(function () { btn.textContent = 'Copy'; }, 1600); };
-      var select = function () { var r = document.createRange(); r.selectNodeContents(pre); var s = getSelection(); s.removeAllRanges(); s.addRange(r); done('Selected'); };
-      try {
-        navigator.clipboard.writeText(text).then(function () { done('Copied'); }, select);
-      } catch (e) { select(); }
-    });
-  });
-})();
-</script>
+<script src="data.js"></script>
+<script src="confidence.js"></script>
+<script src="site.js"></script>
 </body>
 </html>
