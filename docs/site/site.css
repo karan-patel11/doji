@@ -102,19 +102,21 @@ code { font-family: var(--mono); font-size: .86em; }
 .soon i { width: 7px; height: 7px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 0 rgba(197,160,89,.6); animation: pulse 2.4s ease-out infinite; }
 .soon::before { display: none; }
 @keyframes pulse { to { box-shadow: 0 0 0 12px rgba(197,160,89,0); } }
-.hero h1 { max-width: 19ch; font-size: clamp(40px, 4.6vw, 68px); }
+.hero h1 { max-width: none; font-size: clamp(40px, 4vw, 62px); }
 .cta { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 4px; }
 .fine { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--text-faint); }
 
 /* the crew on stage */
-.stage { position: relative; isolation: isolate; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); align-items: end; padding-top: 110px; }
+.stage { --h: clamp(210px, 22vw, 320px); position: relative; isolation: isolate; display: grid; grid-template-columns: 1fr 1fr 1.45fr 1fr 1.15fr; align-items: end; padding-top: 110px; }
 .stage::before { content: ""; position: absolute; z-index: -1; left: -8%; right: -8%; bottom: 30px; height: 78%; background:
   radial-gradient(42% 60% at 50% 100%, rgba(231,213,169,.2), transparent 70%),
   radial-gradient(60% 50% at 50% 100%, rgba(197,160,89,.14), transparent 70%); }
 .stage::after { content: ""; position: absolute; z-index: -1; left: 4%; right: 4%; bottom: 30px; height: 1px; background: linear-gradient(90deg, transparent, var(--gold), transparent); opacity: .7; }
 .stage button { position: relative; display: flex; flex-direction: column; align-items: center; padding: 0; border: 0; background: none; cursor: pointer; min-width: 0; -webkit-tap-highlight-color: transparent; }
-.stage img { height: clamp(220px, 27vw, 380px); width: auto; max-width: 118%; object-fit: contain; transform-origin: 50% 100%; filter: saturate(.72) brightness(.7); transition: filter .5s var(--ease), transform .6s var(--ease); animation: idle 6s ease-in-out infinite; animation-delay: var(--d, 0s); translate: var(--px, 0) 0; }
+.stage img { height: var(--h); width: auto; max-width: none; object-fit: contain; transform-origin: 50% 100%; filter: saturate(.72) brightness(.7); transition: filter .5s var(--ease), transform .6s var(--ease); animation: idle 6s ease-in-out infinite; animation-delay: var(--d, 0s); translate: var(--px, 0) 0; }
 @keyframes idle { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+.stage button[data-c="yoko"] { z-index: 2; }
+.stage button[data-c="yoko"] img { height: calc(var(--h) * 1.25); }
 .stage button:hover img { filter: saturate(.95) brightness(.92); }
 .stage button[aria-checked="true"] img { filter: drop-shadow(0 0 30px rgba(231,213,169,.28)); animation: none; transform: scale(1.07); }
 .stage .nm { height: 30px; padding-top: 10px; font: 500 11px/1 var(--body); letter-spacing: .3em; text-transform: uppercase; color: var(--text-faint); transition: color .3s; }
@@ -141,8 +143,7 @@ code { font-family: var(--mono); font-size: .86em; }
 }
 @media (max-width: 560px) {
   .hero h1 { font-size: 34px; }
-  .stage { padding-top: 96px; }
-  .stage img { height: 168px; }
+  .stage { --h: 148px; padding-top: 96px; }
   .stage .nm { font-size: 9.5px; letter-spacing: .18em; }
   .btn { min-height: 46px; padding: 0 22px; }
 }
