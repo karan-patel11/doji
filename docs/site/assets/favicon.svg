@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill-rule="evenodd" stroke-linejoin="round">
+<g id="container" transform="scale(0.015625)">
+<path fill="#0B1D16" d="M0 0H1024V1024H0Z"/>
+</g>
+<g id="silhouette" transform="translate(0)">
+<path fill-rule="nonzero" fill="#C5A059" d="M0 1 Q2 1 8 5 Q14 1 16 1 L14 4 L9 6 L14 6 L16 8 L13 9 L9 7 V12 L8 16 L7 12 V7 L3 9 L0 8 L2 6 H7 L2 4Z M7 3 H9 V6 H7Z"/>
+</g>
+</svg>

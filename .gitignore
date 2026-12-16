@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+evidence/
+cache/
+*.egg-info/
+build/
+dist/
+# generated on each machine by `stockdesk template`; holds local paths
+/desk-team.template.yaml
+/mention-test.template.yaml
+
+# live checks write here (scripts/gdelt_reliability.py); fetched data, never committed
+/live/
